@@ -1,0 +1,188 @@
+{
+  "Assets/Welcome/Welcome2DScript.cs": {
+    "mtime": 1783057764.0,
+    "seen": 1798123842.6461728,
+    "ast_hash": "b16a00a8ebb3958cb63a03b38a865f8d",
+    "semantic_hash": "b16a00a8ebb3958cb63a03b38a865f8d"
+  },
+  "Assets/_Project/Scripts/AI/Evaluator.cs": {
+    "mtime": 1795621404.0,
+    "seen": 1798123842.6461816,
+    "ast_hash": "497a124ed0fa459b07c751c7e9e5faa2",
+    "semantic_hash": "497a124ed0fa459b07c751c7e9e5faa2"
+  },
+  "Assets/_Project/Scripts/AI/GreedyAi.cs": {
+    "mtime": 1795622558.0,
+    "seen": 1798123842.6461856,
+    "ast_hash": "e276784abd0a3118252d4b5900f3412b",
+    "semantic_hash": "e276784abd0a3118252d4b5900f3412b"
+  },
+  "Assets/_Project/Scripts/AI/MinimaxAI.cs": {
+    "mtime": 1795622506.0,
+    "seen": 1798123842.6461878,
+    "ast_hash": "62bf6bacdd8814c073d8d9329c67c384",
+    "semantic_hash": "62bf6bacdd8814c073d8d9329c67c384"
+  },
+  "Assets/_Project/Scripts/Core/Board.cs": {
+    "mtime": 1794559964.0,
+    "seen": 1798123842.64619,
+    "ast_hash": "1613f9a871340a72dbbc5f49cd95c1a1",
+    "semantic_hash": "1613f9a871340a72dbbc5f49cd95c1a1"
+  },
+  "Assets/_Project/Scripts/Core/Coord.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6461916,
+    "ast_hash": "8a48b8666acad6f83bb1059d55572ead",
+    "semantic_hash": "8a48b8666acad6f83bb1059d55572ead"
+  },
+  "Assets/_Project/Scripts/Core/GameState.cs": {
+    "mtime": 1795533718.0,
+    "seen": 1798123842.6461935,
+    "ast_hash": "36ac977c73bb72a05a691e185f03ef23",
+    "semantic_hash": "36ac977c73bb72a05a691e185f03ef23"
+  },
+  "Assets/_Project/Scripts/Core/Move.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6461952,
+    "ast_hash": "eff94d35f0f2708cf33282a0ed9513a2",
+    "semantic_hash": "eff94d35f0f2708cf33282a0ed9513a2"
+  },
+  "Assets/_Project/Scripts/Core/MoveGenerator.cs": {
+    "mtime": 1795533720.0,
+    "seen": 1798123842.6461968,
+    "ast_hash": "f83a8e4be1128869b5e5785dc4e4d7a5",
+    "semantic_hash": "f83a8e4be1128869b5e5785dc4e4d7a5"
+  },
+  "Assets/_Project/Scripts/Core/MoveRecord.cs": {
+    "mtime": 1794402458.0,
+    "seen": 1798123842.6461985,
+    "ast_hash": "18369a6663953ecbfc052970720e7016",
+    "semantic_hash": "18369a6663953ecbfc052970720e7016"
+  },
+  "Assets/_Project/Scripts/Core/Piece.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6462004,
+    "ast_hash": "88080e408141a2fbb333dd59b02a5e89",
+    "semantic_hash": "88080e408141a2fbb333dd59b02a5e89"
+  },
+  "Assets/_Project/Scripts/Core/PieceType.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6462023,
+    "ast_hash": "f9539a0f9ec7dfe13c61600ef01dbe61",
+    "semantic_hash": "f9539a0f9ec7dfe13c61600ef01dbe61"
+  },
+  "Assets/_Project/Scripts/Core/Side.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.646204,
+    "ast_hash": "ecabecb82f8f38c27532e59006820314",
+    "semantic_hash": "ecabecb82f8f38c27532e59006820314"
+  },
+  "Assets/_Project/Scripts/Presentation/BoardView.cs": {
+    "mtime": 1794927882.0,
+    "seen": 1798123842.6462057,
+    "ast_hash": "8a92963fd9630e174eb3617a527784e1",
+    "semantic_hash": "8a92963fd9630e174eb3617a527784e1"
+  },
+  "Assets/_Project/Scripts/Presentation/GameController.cs": {
+    "mtime": 1795622924.0,
+    "seen": 1798123842.6462076,
+    "ast_hash": "1745011b3051ae84e0a307486179bb50",
+    "semantic_hash": "1745011b3051ae84e0a307486179bb50"
+  },
+  "Assets/_Project/Tests/Tests/BoardMoveTests.cs": {
+    "mtime": 1794561456.0,
+    "seen": 1798123842.646209,
+    "ast_hash": "24eae470176d3cd04c253e235eb3b661",
+    "semantic_hash": "24eae470176d3cd04c253e235eb3b661"
+  },
+  "Assets/_Project/Tests/Tests/BoardTests.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.646211,
+    "ast_hash": "6451eb3464d9b3d09fdc96ec2bfdf3fe",
+    "semantic_hash": "6451eb3464d9b3d09fdc96ec2bfdf3fe"
+  },
+  "Assets/_Project/Tests/Tests/CoordTests.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6462123,
+    "ast_hash": "75f57fd9a2d8dc6e57153365758921a4",
+    "semantic_hash": "75f57fd9a2d8dc6e57153365758921a4"
+  },
+  "Assets/_Project/Tests/Tests/EvaluatorTests.cs": {
+    "mtime": 1795622552.0,
+    "seen": 1798123842.6462138,
+    "ast_hash": "fff0bdb3c94376a9be6155e07a89798e",
+    "semantic_hash": "fff0bdb3c94376a9be6155e07a89798e"
+  },
+  "Assets/_Project/Tests/Tests/GameStateTests.cs": {
+    "mtime": 1794401522.0,
+    "seen": 1798123842.6462157,
+    "ast_hash": "5b0d4bb65bdc51c3c68e7f91f9e280ea",
+    "semantic_hash": "5b0d4bb65bdc51c3c68e7f91f9e280ea"
+  },
+  "Assets/_Project/Tests/Tests/GreedyAITests.cs": {
+    "mtime": 1795623020.0,
+    "seen": 1798123842.646217,
+    "ast_hash": "0bb6afe7b9e65ca9ad2c100d552a2004",
+    "semantic_hash": "0bb6afe7b9e65ca9ad2c100d552a2004"
+  },
+  "Assets/_Project/Tests/Tests/MinimaxAITests.cs": {
+    "mtime": 1795622924.0,
+    "seen": 1798123842.6462188,
+    "ast_hash": "943f442bf151b228a02012fa20e115bc",
+    "semantic_hash": "943f442bf151b228a02012fa20e115bc"
+  },
+  "Assets/_Project/Tests/Tests/MoveGeneratorTests.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6462207,
+    "ast_hash": "7a1cbd3f38058a9ad11a4d3a9a9ab83f",
+    "semantic_hash": "7a1cbd3f38058a9ad11a4d3a9a9ab83f"
+  },
+  "Assets/_Project/Tests/Tests/MoveTests.cs": {
+    "mtime": 1794401808.0,
+    "seen": 1798123842.6462226,
+    "ast_hash": "e9d7cdffe41e8da6e5838d7b82531c82",
+    "semantic_hash": "e9d7cdffe41e8da6e5838d7b82531c82"
+  },
+  "Packages/manifest.json": {
+    "mtime": 1792154076.0,
+    "seen": 1798123842.6462245,
+    "ast_hash": "fb077f843844809f5c5dec544b8f998d",
+    "semantic_hash": "fb077f843844809f5c5dec544b8f998d"
+  },
+  "Packages/packages-lock.json": {
+    "mtime": 1792154224.0,
+    "seen": 1798123842.646226,
+    "ast_hash": "ccfe050f712859c447488c7b5812c490",
+    "semantic_hash": "ccfe050f712859c447488c7b5812c490"
+  },
+  "ProjectSettings/Packages/com.unity.ai.assistant/Settings.json": {
+    "mtime": 1792151708.0,
+    "seen": 1798123842.6462276,
+    "ast_hash": "4f9c21d5609f1a76712f4f1619c9291d",
+    "semantic_hash": "4f9c21d5609f1a76712f4f1619c9291d"
+  },
+  "ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json": {
+    "mtime": 1792155066.0,
+    "seen": 1798123842.6462293,
+    "ast_hash": "f4988debef69723381b17eb7606d9421",
+    "semantic_hash": "f4988debef69723381b17eb7606d9421"
+  },
+  "ProjectSettings/SceneTemplateSettings.json": {
+    "mtime": 1794561724.0,
+    "seen": 1798123842.646231,
+    "ast_hash": "eeb26e313b89cd9334b828428a4847ef",
+    "semantic_hash": "eeb26e313b89cd9334b828428a4847ef"
+  },
+  "ProjectSettings/ProjectVersion.txt": {
+    "mtime": 1792154866.0,
+    "seen": 1798123842.6462326,
+    "ast_hash": "a6ed6fe759d33be99ef1a9c250d2860a",
+    "semantic_hash": "a6ed6fe759d33be99ef1a9c250d2860a"
+  },
+  "README.md": {
+    "mtime": 1792255396.0,
+    "seen": 1798123842.646234,
+    "ast_hash": "7db6fc36548ba020ec9021dfbe6fc71e",
+    "semantic_hash": "7db6fc36548ba020ec9021dfbe6fc71e"
+  }
+}

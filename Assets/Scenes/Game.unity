@@ -286,6 +286,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Chess.Presentation::GameController
   boardView: {fileID: 633378441}
+  aiSide: 1
+  aiDelay: 0.6
+  aiDepth: 4
 --- !u!4 &178483009
 Transform:
   m_ObjectHideFlags: 0
@@ -347,6 +350,7 @@ MonoBehaviour:
   - {fileID: -218860341043297278, guid: 1ba6158a5cff3f84f8c73d90e34f90e1, type: 3}
   - {fileID: 8339458139887555430, guid: f66927b7ea2511d4fab1ddf8b6e90358, type: 3}
   - {fileID: -4218716536428844001, guid: ceded1cefe9132c43bd0d0967d9bcbca, type: 3}
+  highlightColor: {r: 0.3, g: 0.8, b: 0.3, a: 0.5}
 --- !u!4 &633378442
 Transform:
   m_ObjectHideFlags: 0

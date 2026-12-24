@@ -4,34 +4,6 @@ namespace Chess.Core
 {
     public static class MoveGenerator
     {
-        private static readonly Coord[] KnightOffsets =
-        {
-            new Coord(1, 2), new Coord(2, 1), new Coord(2, -1), new Coord(1, -2),
-            new Coord(-1, -2), new Coord(-2, -1), new Coord(-2, 1), new Coord(-1, 2)
-        };
-
-        private static readonly Coord[] KingOffsets =
-        {
-            new Coord(1, 1), new Coord(1, -1), new Coord(-1, -1), new Coord(-1, 1),
-            new Coord(0, 1), new Coord(-1, 0), new Coord(0, -1), new Coord(1, 0)
-        };
-
-        private static readonly Coord[] RookDirections =
-        {
-            new Coord(0, 1), new Coord(0, -1), new Coord(1, 0), new Coord(-1, 0)
-        };
-
-        private static readonly Coord[] BishopDirections =
-        {
-            new Coord(1, 1), new Coord(1, -1), new Coord(-1, 1), new Coord(-1, -1)
-        };
-
-        private static readonly Coord[] PawnDirections =
-        {
-            new Coord(0, 1), new Coord(0, -1), new Coord(1, 0), new Coord(-1, 0),
-            new Coord(1, 1), new Coord(1, -1), new Coord(-1, 1), new Coord(-1, -1)
-        };
-
         public static List<Move> GetMoves(Board board, Coord from)
         {
             List<Move> moves = new List<Move>();
@@ -40,22 +12,29 @@ namespace Chess.Core
 
             if (piece == null)
                 return moves;
-
-            if (piece.Type == PieceType.Knight)
-                AddJumpMoves(board, from, piece, KnightOffsets, moves);
-            else if (piece.Type == PieceType.King)
-                AddJumpMoves(board, from, piece, KingOffsets, moves);
-            else if (piece.Type == PieceType.Rook)
-                AddSlideMoves(board, from, piece, RookDirections, moves);
-            else if (piece.Type == PieceType.Bishop)
-                AddSlideMoves(board, from, piece, BishopDirections, moves);
-            else if (piece.Type == PieceType.Queen)
-            {
-                AddSlideMoves(board, from, piece, BishopDirections, moves);
-                AddSlideMoves(board, from, piece, RookDirections, moves);
-            }
-            else if (piece.Type == PieceType.Pawn)
+            if (piece.Type == PieceType.Pawn)
                 AddPawnMoves(board, from, piece, moves);
+            else
+            {
+                AddJumpMoves(board, from, piece, piece.Definition.Jumps, moves);
+                AddSlideMoves(board, from, piece, piece.Definition.Slides, moves);
+            }
+
+            // if (piece.Type == PieceType.Knight)
+            //     AddJumpMoves(board, from, piece, KnightOffsets, moves);
+            // else if (piece.Type == PieceType.King)
+            //     AddJumpMoves(board, from, piece, KingOffsets, moves);
+            // else if (piece.Type == PieceType.Rook)
+            //     AddSlideMoves(board, from, piece, RookDirections, moves);
+            // else if (piece.Type == PieceType.Bishop)
+            //     AddSlideMoves(board, from, piece, BishopDirections, moves);
+            // else if (piece.Type == PieceType.Queen)
+            // {
+            //     AddSlideMoves(board, from, piece, BishopDirections, moves);
+            //     AddSlideMoves(board, from, piece, RookDirections, moves);
+            // }
+            // else if (piece.Type == PieceType.Pawn)
+            //     AddPawnMoves(board, from, piece, moves);
 
             return moves;
         }

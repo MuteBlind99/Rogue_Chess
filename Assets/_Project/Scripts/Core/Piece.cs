@@ -1,3 +1,5 @@
+using System;
+
 namespace Chess.Core
 {
     /// <summary>
@@ -6,18 +8,23 @@ namespace Chess.Core
     /// </summary>
     public class Piece
     {
-        public PieceType Type { get; }
+        public PieceDefinition Definition {get; }
         public Side Side { get; }
-
         /// <summary>Utile pour le premier double pas du pion.</summary>
         public bool HasMoved { get; set; }
+        
+        public PieceType Type=> Definition.Type;
+        
 
-        public Piece(PieceType type, Side side)
+        public Piece(PieceDefinition definition, Side side)
         {
-            Type = type;
+            if (definition == null)
+                throw new ArgumentNullException(nameof(definition));
+            
+            Definition = definition;
             Side = side;
         }
-
+        public Piece(PieceType type, Side side): this(StandardPieces.For(type), side){ }
         public override string ToString() => $"{Side} {Type}";
     }
 }
