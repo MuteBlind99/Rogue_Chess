@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Chess.AI;
 using Chess.Core;
-using Chess.Presentation;
+using Chess.Data;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -14,6 +14,7 @@ namespace Chess.Presentation
         [SerializeField] private Side aiSide = Side.Black;
         [SerializeField] private float aiDelay = 0.6f;
         [SerializeField, Range(1, 4)] private int aiDepth = 3;
+        [SerializeField] private PieceDefinitionAsset testPiece;
 
         private GameState _game;
 
@@ -25,7 +26,12 @@ namespace Chess.Presentation
 
         private void Start()
         {
-            _game = new GameState(Board.CreateStandard());
+            Board board = Board.CreateStandard();
+
+            if (testPiece != null)
+                board.Set(Coord.Parse("b1"), new Piece(testPiece.ToDefinition(), Side.White));
+
+            _game = new GameState(board);
             boardView.Refresh(_game.Board);
         }
 

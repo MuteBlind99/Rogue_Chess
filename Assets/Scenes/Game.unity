@@ -287,8 +287,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Chess.Presentation::GameController
   boardView: {fileID: 633378441}
   aiSide: 1
-  aiDelay: 0.6
-  aiDepth: 4
+  aiDelay: 0.8
+  aiDepth: 3
+  testPiece: {fileID: 11400000, guid: 3b1c53a2b7aa5f943a121c678b4b7732, type: 2}
 --- !u!4 &178483009
 Transform:
   m_ObjectHideFlags: 0
@@ -343,6 +344,7 @@ MonoBehaviour:
   - {fileID: 942916853256149422, guid: 0b682e9669ef37841a789ae6b39cfca2, type: 3}
   - {fileID: -7756440180516420752, guid: 42e38ad8cf80651468b7d81724fa3ab0, type: 3}
   - {fileID: 2640354829603779115, guid: 40a9d77fa89403d4086bb97523268920, type: 3}
+  - {fileID: 0}
   blackSprites:
   - {fileID: -8514513400227571765, guid: c620f53a638b37e49a4d1d4c436650c5, type: 3}
   - {fileID: -2389349826729745081, guid: 0311d4cd31b476f47adc656b84ed8597, type: 3}
@@ -350,7 +352,11 @@ MonoBehaviour:
   - {fileID: -218860341043297278, guid: 1ba6158a5cff3f84f8c73d90e34f90e1, type: 3}
   - {fileID: 8339458139887555430, guid: f66927b7ea2511d4fab1ddf8b6e90358, type: 3}
   - {fileID: -4218716536428844001, guid: ceded1cefe9132c43bd0d0967d9bcbca, type: 3}
+  - {fileID: 0}
   highlightColor: {r: 0.3, g: 0.8, b: 0.3, a: 0.5}
+  customPieces:
+  - {fileID: 11400000, guid: a361ef8898e92654a8e7135b52deebae, type: 2}
+  - {fileID: 11400000, guid: 3b1c53a2b7aa5f943a121c678b4b7732, type: 2}
 --- !u!4 &633378442
 Transform:
   m_ObjectHideFlags: 0

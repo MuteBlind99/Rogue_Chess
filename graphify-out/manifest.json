@@ -6,10 +6,10 @@
     "semantic_hash": "b16a00a8ebb3958cb63a03b38a865f8d"
   },
   "Assets/_Project/Scripts/AI/Evaluator.cs": {
-    "mtime": 1795621404.0,
-    "seen": 1798123842.6461816,
-    "ast_hash": "497a124ed0fa459b07c751c7e9e5faa2",
-    "semantic_hash": "497a124ed0fa459b07c751c7e9e5faa2"
+    "mtime": 1798128310.0,
+    "seen": 1798128862.8433769,
+    "ast_hash": "faad05ceca2f24bf15ebd8c75a7ff5a9",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/AI/GreedyAi.cs": {
     "mtime": 1795622558.0,
@@ -48,10 +48,10 @@
     "semantic_hash": "eff94d35f0f2708cf33282a0ed9513a2"
   },
   "Assets/_Project/Scripts/Core/MoveGenerator.cs": {
-    "mtime": 1795533720.0,
-    "seen": 1798123842.6461968,
-    "ast_hash": "f83a8e4be1128869b5e5785dc4e4d7a5",
-    "semantic_hash": "f83a8e4be1128869b5e5785dc4e4d7a5"
+    "mtime": 1798128310.0,
+    "seen": 1798128862.8434017,
+    "ast_hash": "9d909ce34ef4a53d646ed5d3617f2489",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/MoveRecord.cs": {
     "mtime": 1794402458.0,
@@ -60,10 +60,10 @@
     "semantic_hash": "18369a6663953ecbfc052970720e7016"
   },
   "Assets/_Project/Scripts/Core/Piece.cs": {
-    "mtime": 1794401808.0,
-    "seen": 1798123842.6462004,
-    "ast_hash": "88080e408141a2fbb333dd59b02a5e89",
-    "semantic_hash": "88080e408141a2fbb333dd59b02a5e89"
+    "mtime": 1798127802.0,
+    "seen": 1798128862.843407,
+    "ast_hash": "6a481a53d1268394a9c8a62df97a519f",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/PieceType.cs": {
     "mtime": 1794401808.0,
@@ -184,5 +184,2621 @@
     "seen": 1798123842.646234,
     "ast_hash": "7db6fc36548ba020ec9021dfbe6fc71e",
     "semantic_hash": "7db6fc36548ba020ec9021dfbe6fc71e"
+  },
+  "Assets/_Project/Scripts/Core/PieceDefinition.cs": {
+    "mtime": 1798127218.0,
+    "seen": 1798128862.8434098,
+    "ast_hash": "4dac5f3f5da9994e3d4213330c1bbbd8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Core/StandardPieces.cs": {
+    "mtime": 1798127802.0,
+    "seen": 1798128862.8434186,
+    "ast_hash": "20b7e43bc79176ff62cff8efe9b792bb",
+    "semantic_hash": ""
+  },
+  "Assets/Welcome/2d-template.png": {
+    "mtime": 1783057764.0,
+    "seen": 1798128862.8434663,
+    "ast_hash": "7b666c9379bdf2be2bff6ed6aff20d8f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Art/Board/Square.png": {
+    "mtime": 1791275882.0,
+    "seen": 1798128862.8434682,
+    "ast_hash": "f401b3634515b4b0ad7db05f997d9aee",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434703,
+    "ast_hash": "bd20bb637d4c845d411765ae2827793b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434725,
+    "ast_hash": "fda7d203128a65141a730489551c941e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434741,
+    "ast_hash": "0c9bc284afaffa23b7e7de21a7daf079",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434763,
+    "ast_hash": "a98f9c07cd46ff3ca0f8c8a91032d5e0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843478,
+    "ast_hash": "1919f7f94916d814356df7a5888e7498",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84348,
+    "ast_hash": "f7aad4e3814b6e5966f33c7b4cbe329c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843482,
+    "ast_hash": "da48db5a16d12f8e24a9c11d4342b997",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434842,
+    "ast_hash": "b82611031e893f943ed75916cae89a9b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434873,
+    "ast_hash": "ebf65f6ea24908e7b635a89bfce05457",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843489,
+    "ast_hash": "043bab7c65deff59f221ce0753c0d368",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843491,
+    "ast_hash": "9f755a18f24b9a32959e6d894d6cc339",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/48px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8434927,
+    "ast_hash": "ab0bd94fc3c1affa5d8da2894d74f5e8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843495,
+    "ast_hash": "97cc2c6b1e078cf10eae7d1899ba2944",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843497,
+    "ast_hash": "f062410acf50a3ca08338ecfbc35c4ef",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843499,
+    "ast_hash": "613bf876f168b7e66019b7f2e9c7cfab",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435009,
+    "ast_hash": "4b57c2a46a630f8e9f759ac864209687",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435028,
+    "ast_hash": "12043531d794506bfdf735ebe1acfd25",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435047,
+    "ast_hash": "ff6d35f2a3320a0fe162b5ff297f3701",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435063,
+    "ast_hash": "aa6aadcb7b323027d037d6cc8d41d300",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435085,
+    "ast_hash": "7578b8b12d959baecffe216b155efb90",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435104,
+    "ast_hash": "da27a3e80e3e5407c29e81804fb5a102",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435123,
+    "ast_hash": "57fdf0299fc2b4f589f3debfc0532187",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435147,
+    "ast_hash": "712fb9f310900e3ae07ccabd8a0d2d77",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/64px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435166,
+    "ast_hash": "1354cbac59b4228c322fd5e125c78591",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435187,
+    "ast_hash": "63011cf5c76c0d6561a945294c594d06",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435204,
+    "ast_hash": "955a3c7b62c1ccc9edb6d4bab4957cf8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435228,
+    "ast_hash": "611a4e51e6951f610d118c29310c7cdc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435247,
+    "ast_hash": "35157801da1eb68b9bb7d17ae42d4d3f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435264,
+    "ast_hash": "bbd6becdd2c21a1bb3a832fae47b3122",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435285,
+    "ast_hash": "0bdc20573edef48915120dffbc8639f3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435302,
+    "ast_hash": "dc46953d7328a0a770648e435bdd5fe7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843532,
+    "ast_hash": "18731f71a13feb6523522882810654ed",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435338,
+    "ast_hash": "32bdca214cdcddd2887b3f7eac86f0a2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843536,
+    "ast_hash": "111402143d279952848fda595dd942eb",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435376,
+    "ast_hash": "4973da536a0545d32ccc89d270705452",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/heightmaps/96px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435397,
+    "ast_hash": "1ad2d57caf071f97bafc64e2ef221aef",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435416,
+    "ast_hash": "0b290e97294e712a5a89542d6b21613c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435433,
+    "ast_hash": "8a94056452617052fced1cf61bc9ddfc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435452,
+    "ast_hash": "1fac046958c8960d989c04a6afbc8294",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435469,
+    "ast_hash": "594d4ca63e41916c9684b9a90bfc6bd5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843549,
+    "ast_hash": "d6959316faf004c90a416134acd06219",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435512,
+    "ast_hash": "3332025c7c34d0bd01242c9a2d71c6a7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843553,
+    "ast_hash": "4826a107e958ca7ace1378c2509d97bc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843555,
+    "ast_hash": "fb608995dccc83b4a710e6fb1a5780f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435571,
+    "ast_hash": "1d91663c2432aac30a77532d10c2e0ca",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435593,
+    "ast_hash": "7e3198ef5732b53c158ab89ca58581a1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435612,
+    "ast_hash": "2cc176d041ce120d82965495e5c5ec8d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/48px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843563,
+    "ast_hash": "21ac2e196e07a2f3fe99539f81f005d3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843565,
+    "ast_hash": "1afbc7e4ada84a6261a10cf297f1df1b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843567,
+    "ast_hash": "741fe4b9c7c2accf5dc79064ed5c5d77",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435688,
+    "ast_hash": "123857e8b612b2d7acf4172a053ec409",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435721,
+    "ast_hash": "331732aca765339b051ab9bfd3505208",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435743,
+    "ast_hash": "489df0e70e660af30cd86210284f635c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435764,
+    "ast_hash": "6368f8fc531389bf90d52f27e24fc4ea",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843578,
+    "ast_hash": "8c27dd188a0b7896fcdbe9a0d04d1dfe",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435805,
+    "ast_hash": "e609835b9b3168f4ff1c8ec3c82b1307",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435822,
+    "ast_hash": "ef94d306bb710fa477865bc51d37db2d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843584,
+    "ast_hash": "036d6090b0b7b91e19002d25819d233a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435857,
+    "ast_hash": "1c707b6d26f75324dd9f0ecb0bd8a5c7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/64px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435879,
+    "ast_hash": "5ae0a8d83a500b3ec39f79509caa7273",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/bishop_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435895,
+    "ast_hash": "dbd498463d8313acb1113c944841e6b5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/bishop_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435917,
+    "ast_hash": "1b9311af7848b2c20bdc01e2b29f844a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/king_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435938,
+    "ast_hash": "972ea6d6e9a20cae90c5813d0766b615",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/king_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435955,
+    "ast_hash": "58fd955b25bd4c82d56a525fdbabf2b3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/knight_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8435974,
+    "ast_hash": "21d301311aef91cabfe89024493f877e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/knight_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843599,
+    "ast_hash": "ca58f4f248b4bb8e7c57a797dc6ac39c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/pawn_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436012,
+    "ast_hash": "cd7b03846a75241a2f975ea0c075065c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/pawn_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843603,
+    "ast_hash": "ded49f32dc3453a8979fe0d1d38d1bc2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/queen_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436048,
+    "ast_hash": "40a08884f3eb22addadaeddf793a2528",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/queen_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436067,
+    "ast_hash": "96d93c72f8a21ffc89d9ad4bbd8f3583",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/rook_dark.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436086,
+    "ast_hash": "a9fbe9b4e48beffd4d7573811b92447b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/normals/96px/rook_light.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436103,
+    "ast_hash": "7e4d60176f15c252e534c152a8c3b7b0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436124,
+    "ast_hash": "bf204ce53eb3a9796f66e120099546e4",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843614,
+    "ast_hash": "fa766e39104daff63396e1077d245275",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436165,
+    "ast_hash": "fca97b6d0c16385d5a19d04eb8591f38",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436184,
+    "ast_hash": "0d5cf1f4a132bfaa0a27782c8bffb7ad",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436203,
+    "ast_hash": "50fde8d226d5f001efec22f979c9c4ad",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436224,
+    "ast_hash": "fddd74920db0b6acebd831a7d9bafb6e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436244,
+    "ast_hash": "2384fe32e539cf7202e6fa8d028845f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436265,
+    "ast_hash": "62d34e7b939d387ef3e84ea6f7a1902a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436284,
+    "ast_hash": "657a2defbc36dec6ba290f05242f07ef",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84363,
+    "ast_hash": "c4db6261005a704288fffd68b1af32eb",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436322,
+    "ast_hash": "07bd410471669a2c5b7054eabb4ceaae",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436341,
+    "ast_hash": "35e3876f371d7c1e4652e19e657a7d36",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843636,
+    "ast_hash": "b4eb98fbdd746f4383dbf4d2a5d35e98",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843638,
+    "ast_hash": "a882806237005127e254437327743f45",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436399,
+    "ast_hash": "440f6bc60866d5f65c0a2d756b92c386",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436418,
+    "ast_hash": "e99391e53743106d9cd7aafe6b31dd2b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436437,
+    "ast_hash": "856cd3210f935aeda1b30cbcf3b99236",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436458,
+    "ast_hash": "5c6abe6fef6e4e55c6dd32cf0f850d4b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436475,
+    "ast_hash": "92b05eedd727211b7919782526292664",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436494,
+    "ast_hash": "76121e5d20cd3d53597fa4b4488e45bb",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436513,
+    "ast_hash": "56948fae0df4200b7d20518d3044e1fe",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436534,
+    "ast_hash": "51661a8ede4ad1534540abec9e36819c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436553,
+    "ast_hash": "f05bd9821518b28eec7e7d2d9280e71d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436573,
+    "ast_hash": "bd93b72ff09f0b38cb8a3afa29946f93",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436592,
+    "ast_hash": "f5f13bebe67c32e5e3f07931740203b5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436613,
+    "ast_hash": "e2651b43b466a135afe5456945a65bc1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436635,
+    "ast_hash": "4d3890d2bbad6c1936594afc8c6bec54",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436654,
+    "ast_hash": "a6279db1fb95c2d44569a74151e503fa",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436673,
+    "ast_hash": "f116fe432acd5251fb61bb1312a430b1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436692,
+    "ast_hash": "bcbdf7e017a56d7ea5ab85f2b1d23f71",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843671,
+    "ast_hash": "8b8630b226f8a0ebbe4ab690a712435b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843673,
+    "ast_hash": "3f043c43d83a869ec75385614c919baf",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843675,
+    "ast_hash": "8360de3c37d6438c00f96619ced37a54",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843677,
+    "ast_hash": "be807e5c569d24e22a5371bfa30c360b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436787,
+    "ast_hash": "86a33f2c60b25fd129d083ed053fcce3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436809,
+    "ast_hash": "be512ae3291bb1f91b648c1153d4493c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436825,
+    "ast_hash": "6629d5795afe3ba298e76af0269a8fb9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436847,
+    "ast_hash": "12b2908a4f1af4c1d2f336f52c9eeacf",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436863,
+    "ast_hash": "cd70d9d2941473c96cbe89feb4bdc93d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436882,
+    "ast_hash": "9be0e701d087f4ab281e3d240614f36e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436902,
+    "ast_hash": "1e7c6929d08a4bdcf213110770a2ce34",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843692,
+    "ast_hash": "0113014a4666e2666e2e8aac00316652",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843694,
+    "ast_hash": "890d545a7595b72e3537e70a051ffed3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843696,
+    "ast_hash": "47df6805239dfca9413bfc59a397c8c8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8436983,
+    "ast_hash": "b61c5363174c39aa66898b45b289aab3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437,
+    "ast_hash": "fc7e0c30f8c6dc67f4574c73416b7bce",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843702,
+    "ast_hash": "18a546995a08ad271ca24b17c16c8e7f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437037,
+    "ast_hash": "45c91553e51cd137018822995a41abfa",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437057,
+    "ast_hash": "1292de7368a4ff0c9d1e6590f7337de2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437076,
+    "ast_hash": "438b936442208d03a5ca488da28a5bbf",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437095,
+    "ast_hash": "839dc4e1a9168c070ac81465843c3072",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437114,
+    "ast_hash": "7bb2ad90a3bfa4862dac0159b45e04ff",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437135,
+    "ast_hash": "eb0080b2c1458d087c79fd998884e76a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437157,
+    "ast_hash": "0c695b5bd0ff228f4e1f99717d11ed2f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437173,
+    "ast_hash": "a994e258bed540af3990a806c8296a83",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437195,
+    "ast_hash": "8249034b5cf17fbfa0d5a569fa11124f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437212,
+    "ast_hash": "706d54ae6a962aeb1e1a4e5c049c657d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843723,
+    "ast_hash": "8a07c49de35e77f3fead29fbc6ac97ee",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843725,
+    "ast_hash": "e87aea6b136eb57edc4fdb46edb8116e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_studio/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437269,
+    "ast_hash": "9a63907742ec97f9c4241a9945f05d82",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437285,
+    "ast_hash": "e57f74e4ce72875ab5099fec9650beab",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437307,
+    "ast_hash": "271b2f06022927078a61dc882a93a73f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437326,
+    "ast_hash": "eec35e397fba8b9128e1bdf40af0414b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437345,
+    "ast_hash": "338af8815996555f4591946a23b7bb8b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437386,
+    "ast_hash": "153bad0c099a5d48df2178edb1baea26",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843741,
+    "ast_hash": "b7107a96f817f74ebfe12c8935375ef7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437436,
+    "ast_hash": "65aa02ca83da70b67278ad6e75390dc5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437462,
+    "ast_hash": "0b0f8a1a6e1d5fe3c39555ace50e46b1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843748,
+    "ast_hash": "7e412bf1bda7910cfd084a91af68a54b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437502,
+    "ast_hash": "1075728897d114558a3a22cd1ae46d76",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437521,
+    "ast_hash": "1f42ef25802071a6e8e0c95e9f2535c7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843754,
+    "ast_hash": "de5793034c8f6948e05056acdb8d1550",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437557,
+    "ast_hash": "ae41a424801b00d1f69e1d05567c0cfa",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437579,
+    "ast_hash": "5bce6b507f08b2d7e47e81f7dff08ff2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437595,
+    "ast_hash": "fdfb5301d1f08b808ead1444924879a5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437617,
+    "ast_hash": "e6ebca96720518763e8480a40428dddb",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437634,
+    "ast_hash": "4a7f791b9ffa0748b4516676af4c4077",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437655,
+    "ast_hash": "20845b56b7b9aa024e0a6673de1d1b96",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437674,
+    "ast_hash": "89ae1411444dcb4951650c54abb3790e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843769,
+    "ast_hash": "c0bc73c4eaa2876ba1c0583fb95e3d66",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437712,
+    "ast_hash": "8cbe37f6a097ba3f5eb7c4df06f221ac",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843773,
+    "ast_hash": "fc7eeccffb134f40a5a0483a2f17257b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843775,
+    "ast_hash": "730eb537eeeb6b85f2dcbb6ce6d8125f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843777,
+    "ast_hash": "d4c4ff9b4d0aa70b965b8636e147c444",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437788,
+    "ast_hash": "7fd0f5d25c587dddcf49eaa82ab42cfa",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437812,
+    "ast_hash": "ded41f269f1db68131c59ffbbb89349d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843783,
+    "ast_hash": "e50a76773f69e64f363612743313a3a5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843785,
+    "ast_hash": "0fd47a1d29ee735911060c16195d0fb2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437867,
+    "ast_hash": "451f252d1fe40764889399b755bbad47",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437889,
+    "ast_hash": "1f0ae2fc3e39b10ad06447fafa500eec",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437905,
+    "ast_hash": "e4181361592493de8dc216471639ee7d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437927,
+    "ast_hash": "f61c7e0e3245540247dfb043fc4e01e1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437943,
+    "ast_hash": "4ec8d56168bbd8ea672f4078443d20f8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437963,
+    "ast_hash": "813cbb147604a1ffce0804f6ef5565a0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8437982,
+    "ast_hash": "c47da1548b01c220ae4f208fa427383a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438,
+    "ast_hash": "cfd8b0937ef924e7775aa59b47ffe6ec",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438022,
+    "ast_hash": "876f47c17c9fef27816fa989c9fa7586",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843804,
+    "ast_hash": "a07ccfb56fa73b22d7d1be45bfb9162f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438058,
+    "ast_hash": "a37db162528eaa6852f8466720a50e30",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843808,
+    "ast_hash": "90c2c98868b43195ed657aea233a3138",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438098,
+    "ast_hash": "4535d7c799093ac6d6b5e8215adebbab",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438115,
+    "ast_hash": "d4da5cd952fca5750e2c99f9d5e4b6d8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438134,
+    "ast_hash": "19af389f73e689edf0ddaec86ac8d5a2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438153,
+    "ast_hash": "2a5c2a4ce2545949bba7a6193958570b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438172,
+    "ast_hash": "6a522b6f55d0963e7ffcd01d66dd9195",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438194,
+    "ast_hash": "64429dfce3090937595d500065fd157d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843821,
+    "ast_hash": "9e78bfb7d43f48e290ca34b62e7b3532",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843823,
+    "ast_hash": "760cd7c652fae8ab41af6a6b60bf81c3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438249,
+    "ast_hash": "a01a1bd9d6dd2a055f543137a3b28218",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438268,
+    "ast_hash": "46badbc119a686dd95eabbb90314eb17",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438284,
+    "ast_hash": "fb437893fa26369e2380f2dae6fe5093",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438303,
+    "ast_hash": "40ab6024b42c5bb549ad5ba3e5528cad",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438323,
+    "ast_hash": "1bb88064732a52ab44cc46af90e3d164",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438342,
+    "ast_hash": "8af5632eae2959750b872057f844dad1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843836,
+    "ast_hash": "5487868ceb176ed56ddeeef9d0d053ed",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438382,
+    "ast_hash": "e912bd7647eb29d4bea46c5dc19ae9ba",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84384,
+    "ast_hash": "3417e198fe743983034382e81a3b71c8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843842,
+    "ast_hash": "8598538204b9d7e695f377002aafb272",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843844,
+    "ast_hash": "7aefe6503f10b1da20376906a23bfeff",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/48px_sun/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438458,
+    "ast_hash": "c518021d23e8fdd3901d23ff2e4c273f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843848,
+    "ast_hash": "216b875f61fd08841d1bf680dd4bfb27",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438497,
+    "ast_hash": "2af18967adbecc6f85f7967f08bf67b4",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438518,
+    "ast_hash": "f87f853acf8e686653848ff5faecef79",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438537,
+    "ast_hash": "fb7eac7e97dcdf7dc8c8cabcace90371",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438556,
+    "ast_hash": "cc18bc512b1b354d9f6eb2e2cadc59d2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438578,
+    "ast_hash": "53e4451223fb2ba3e2f117f413f73117",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438594,
+    "ast_hash": "436332701b9a74d1c16c52e7717831d2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438613,
+    "ast_hash": "08b3e6fea892552c7b1c6fc08ce8fad9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438632,
+    "ast_hash": "d863fc13723fa95d7e1154ec6ff5f1d5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438652,
+    "ast_hash": "dc2997f99dbfc37c288428ffedcb1f18",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438668,
+    "ast_hash": "cbdddb1b0e7bdb32494c92cf40d3e995",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843869,
+    "ast_hash": "4ff06176c3d80e2d281a4315ec44dea2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438709,
+    "ast_hash": "03a4d474f5a2701b70ec530f84359c3c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438728,
+    "ast_hash": "6956601ca508326ad362558172edcc8b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843875,
+    "ast_hash": "7afbc07e9da51860d359e182aa904e2d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438766,
+    "ast_hash": "9eb6bd487b7261b14c2505c15737014b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438785,
+    "ast_hash": "c1d1c8b7b126e211c5b1ec8d6fc62706",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438804,
+    "ast_hash": "1a41a6000d177bf53543afcaf10e75e9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438826,
+    "ast_hash": "e9be55f38febdbf4d32af09d3335527d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438842,
+    "ast_hash": "0666de8708097cd3b9346afc11629c85",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438866,
+    "ast_hash": "18911610a8fb96075adaf7f826d01858",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438883,
+    "ast_hash": "fdbb9a8bcab21f7e9bff529210836b39",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438902,
+    "ast_hash": "136c3c777689d74066407ded607dcce5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438923,
+    "ast_hash": "8833bcc2aee9cf3214d15a44d8fc69c7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843894,
+    "ast_hash": "0801d6bf7bb3f59c2610e942ddd7cf5b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843896,
+    "ast_hash": "56d85838ed0b34dafd89d6c8a9809138",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438976,
+    "ast_hash": "e8f3281abe5e9affc6f0e89ab15597de",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8438995,
+    "ast_hash": "b4c3e1da19b8cf609a4540912ea572e4",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843914,
+    "ast_hash": "8d4102a347fb2a97f4a7c632df52c2b3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439162,
+    "ast_hash": "47d8d7cfb9abf1cc7138843c9308d884",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843918,
+    "ast_hash": "8a95c39f19bfc4102cb203ff87285963",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439202,
+    "ast_hash": "aff3600247bd8546f91fd63e3d9f3e6b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439221,
+    "ast_hash": "b33f1ccf481ecb8bfcb228f4b5f5c9d1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439243,
+    "ast_hash": "a6c6275eb20f76d611bd78aa41136320",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843926,
+    "ast_hash": "a46f7abd77d9b1c8e1f43f357892a73f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843928,
+    "ast_hash": "92da421550f095907de99c8f18cd761c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84393,
+    "ast_hash": "36b2c557070cdcf46552346e724b41f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843932,
+    "ast_hash": "b12796acecf2855b7ba75a86218480f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439336,
+    "ast_hash": "26179842289aeacccd0b970bad4fd858",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439357,
+    "ast_hash": "30f68ec7e4b59c7afd1d24de63fb50cf",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439379,
+    "ast_hash": "5a60b2cd8c55c3240cc4e15acb2244a7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439395,
+    "ast_hash": "3174fce367a9a2bbaeeaeb3208c31aad",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439415,
+    "ast_hash": "cf0aa2c95333769a96f4492a73894e4a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439434,
+    "ast_hash": "be4c2145850a17d89de526faecaa2c92",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439453,
+    "ast_hash": "57aef75e3286f8ad08dd5d0064468a49",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439472,
+    "ast_hash": "1e5a8a7d7ff6d2e2ca0cb264c01528e3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843949,
+    "ast_hash": "c879a5b5efcca60e2cd6d478bdca45ca",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843951,
+    "ast_hash": "7f7f1ecc7bf24002ef279587789b9fd8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843953,
+    "ast_hash": "63e29dc3505a586303f0eabe8db2a258",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439548,
+    "ast_hash": "66129934e00e38eda61ffb2c99259e67",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439565,
+    "ast_hash": "d04dfb653dbd7bf6b98be513d0220b24",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439586,
+    "ast_hash": "4250ec4153c0eb606102341e8c7f66c2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439603,
+    "ast_hash": "f3ab33532e57ff9d554c48826696beee",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439622,
+    "ast_hash": "d14eb4d10a06761a23a3d843473f8a0d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843964,
+    "ast_hash": "21b0ae86c6393380a807cf691cc128f2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439662,
+    "ast_hash": "74c54f9cc5f77da8f77380a80b900f59",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843968,
+    "ast_hash": "0ca1ee304c6f49fff61ca179ef313e03",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439698,
+    "ast_hash": "fdce7dc6fc759dc6b81e4e3c10a2625c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439715,
+    "ast_hash": "09e57c31227f4e071d79b1c8ba5cf7bc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_studio/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439736,
+    "ast_hash": "d45c96f83291c68bbb2e16d47e2c0f3c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439753,
+    "ast_hash": "ea49df87634c5f3964d26487c91258b1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439815,
+    "ast_hash": "127a2f597747f1e8a53d5d626ff7a154",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439837,
+    "ast_hash": "f63634ca19c7f676b70267e0cc0a73f8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439853,
+    "ast_hash": "4a605ec39a4fe71c6d30dd330c6d660a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439875,
+    "ast_hash": "9b82bb78ca7d557efa3c342e2d0150ce",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439896,
+    "ast_hash": "707f0d1e63272c6ec4497c13edd078da",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439915,
+    "ast_hash": "feed608cae46d42bb4067e2d82906354",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439934,
+    "ast_hash": "739b11aa3938ce51595e221dd57e223a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.843995,
+    "ast_hash": "bbe898e0bf01fa70e3a4b3bce307e3b1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439972,
+    "ast_hash": "5a76980eab891549f384bbfa7263ab13",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8439991,
+    "ast_hash": "b1538f6a9251c9b2a77854b1f4874a00",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440013,
+    "ast_hash": "7155b3d10647f50420fd93a51180968e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440034,
+    "ast_hash": "9b820388bb6fb1d49e1c807bf61211f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844005,
+    "ast_hash": "adaf0fa35df9e011685e0b1d0fcf4751",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440073,
+    "ast_hash": "be7b96a98db6c92558ed12f1268a222a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440092,
+    "ast_hash": "91f4511542fa74b7160294195384d580",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844011,
+    "ast_hash": "62f1b9941876e6ff434161e02981adb7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844013,
+    "ast_hash": "cec87f5310b06cc8df67fe04d57b1342",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844015,
+    "ast_hash": "ef4a2c96b665454ea83e04af7f285485",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440168,
+    "ast_hash": "9fb7f7e42dba464dc9f60176f91e81e5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440187,
+    "ast_hash": "66c4b73a54c339c3c6a74f41b814bc78",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440204,
+    "ast_hash": "dd904beb1a33624d3320373d1cc65671",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440225,
+    "ast_hash": "bbfc28cbb05df4f33259fff05df0e18f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440244,
+    "ast_hash": "331367d802cb7e7cb4c0753dce0f2f41",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440263,
+    "ast_hash": "b24a4faaa07a1421d4dfc01493fbdc99",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440282,
+    "ast_hash": "fe3450a5a231ac3857a7bb2be016de58",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440301,
+    "ast_hash": "15cfcbb8f08f33f9f81e0dce3f7d8cc9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844032,
+    "ast_hash": "77fac1df0d02b2a9afc1cf60e60c5c94",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844034,
+    "ast_hash": "97b98f731943233b88e62d2ca46d70d7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440359,
+    "ast_hash": "1e1bef915a3815e6c3d4442aab5fa898",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440378,
+    "ast_hash": "f146a6b5016f99d9b71218585ccc556c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440397,
+    "ast_hash": "135a8e67be85d020648754d59fcfd372",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440416,
+    "ast_hash": "3ea92e594aea5ede9421af7803070779",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440435,
+    "ast_hash": "ba99b2842f6a0b86ba27c6f7f48158e1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440454,
+    "ast_hash": "0114993abac22e350f689311c6ea6979",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440473,
+    "ast_hash": "40e195fc3ff3e2c995157dd954ffb3f7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440492,
+    "ast_hash": "dcd970fe708a8c89c62c39aa39c2ef36",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440511,
+    "ast_hash": "8a3a47f936a4ee1a153b6d76b63c275f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844053,
+    "ast_hash": "118f6d63a73c4bb75442ff40bd8b6a38",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844055,
+    "ast_hash": "d80c5300193cd8dcb1c39a1a67d56e88",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440568,
+    "ast_hash": "b7bbb192fabffc4216dcae0c03004c08",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844059,
+    "ast_hash": "24ff24743171643ceb9f342ac63eb606",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440607,
+    "ast_hash": "55d2b58b28de068825a8fead587d2602",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440628,
+    "ast_hash": "3afddd245cc894858b16d49ecd2d0905",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440647,
+    "ast_hash": "5d78f36fd7526deaf0ae35bda5e7a6d9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440669,
+    "ast_hash": "97eb9767cba23d46afaf53f248ac8200",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440685,
+    "ast_hash": "81c581fccdd9a42217a40841f3882f9f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440707,
+    "ast_hash": "1a2c86387d78be3db6f80e68cace235a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844073,
+    "ast_hash": "5e4bfed2f0440c7b4c3c81b6f6e64a0f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844075,
+    "ast_hash": "63f2496ee1c6e72b2a306b7ec6033dac",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440769,
+    "ast_hash": "7df937a9663123f7b858f18b5eb5adfa",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440785,
+    "ast_hash": "1aa081db0613ef6c7b1d846a2ae05e67",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440807,
+    "ast_hash": "2dc70f6a250fa28b521edee967609f99",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440824,
+    "ast_hash": "b453266ffce201085c3cff78ba941325",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440843,
+    "ast_hash": "929ee0980e6667887d6e576a1cd95d14",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8440988,
+    "ast_hash": "7150000c4e6faad908d19ffdac288778",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844101,
+    "ast_hash": "501ed78db90b96799426705da546bbd1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441029,
+    "ast_hash": "4cdfc5c9dde9612576516cfe5592a4ea",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441048,
+    "ast_hash": "26dd9012657d1cacb48ca065a93a1568",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/64px_sun/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441067,
+    "ast_hash": "4ff4c5f023dc4e7a787e23595511a960",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441086,
+    "ast_hash": "f162527f23299c700d380d0b0c6e5c7a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441105,
+    "ast_hash": "8ec08c4744bc4093dd154c7ab7c99f63",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441124,
+    "ast_hash": "7e8034228622b116469fd592fd39d2a3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441145,
+    "ast_hash": "a25757ed15fbb4acb76e3a8f68d23764",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441164,
+    "ast_hash": "3093c3691e0c0a23a7bda321e793beb6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441186,
+    "ast_hash": "4110ee9fac4f044c74559dca8106c4b0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441203,
+    "ast_hash": "8e823cccf905dcd8aa19a8c11f614851",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441224,
+    "ast_hash": "c83dc454a7d8139f6562031fc653b934",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441243,
+    "ast_hash": "56036dfb7887d5a8c9d5cad2893811ec",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441262,
+    "ast_hash": "82892de411e77e7f74babaea8e8840e6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844128,
+    "ast_hash": "3929837926be29a3bc1c7e9d06c91b2e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441298,
+    "ast_hash": "507a5cda089a4fe6ebf072f6ed0e1f3b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441322,
+    "ast_hash": "0b38b2ff8f04e381d3b9d2aed36e0b4a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441339,
+    "ast_hash": "0472faf2651c37142a21f87c03d1424a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441358,
+    "ast_hash": "f93ac1896ce36ed39b239039d4df4797",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441374,
+    "ast_hash": "4489322d972ee4ad10fefa2ecfc25b42",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441396,
+    "ast_hash": "dafc2f37b81da2c2a35be85a6f0542e6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441412,
+    "ast_hash": "190fa146831522738824f74aaa3977b5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441436,
+    "ast_hash": "dfea9076c973098d93df843b021ecf54",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441453,
+    "ast_hash": "1ec8fecab39dcfa161a7b731ad5d47cc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441472,
+    "ast_hash": "f507ece7426e847b17291c34e18e4005",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441494,
+    "ast_hash": "f15cc54b60103193932ea24069a8d8d3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844151,
+    "ast_hash": "783b66f85bf094481873ba475d622992",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441532,
+    "ast_hash": "ff0c2c1a8054e96c185601b6e6962f59",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441548,
+    "ast_hash": "03bf7eb18560bd8f91c729063bc13e7d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844157,
+    "ast_hash": "4c90dca354259ff84465092d867e94cc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441586,
+    "ast_hash": "19703afe9ef3622dd1068cb7d2818a5f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441606,
+    "ast_hash": "b327f0a5c40553bb1b5aeb8188ee62fe",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441625,
+    "ast_hash": "9aa067a4a1049a3e079d21b3c542d4d1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441644,
+    "ast_hash": "c6a702f6db406f61cb33d771fd8ca34a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441665,
+    "ast_hash": "f8025fd790064cecf30f7c2f296603a7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441682,
+    "ast_hash": "e5a8168d61d8ccd25f3619bc9b297e2e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84417,
+    "ast_hash": "5eb5c083e03a7443c8e0bc1140180bb6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844172,
+    "ast_hash": "feb5954081ba5fa45fdfb88815b06fc1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441741,
+    "ast_hash": "03147ad719c56c7beb6946d575236a36",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441758,
+    "ast_hash": "fba477edc966384c13a7e720008c679b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441806,
+    "ast_hash": "7166d0f9ea6bd7427595dd62453f2753",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441825,
+    "ast_hash": "0cbfa0e0efe0358b37ca4dc04f7fe129",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441846,
+    "ast_hash": "f8058fefe0f492bd6f4c9439f3e2faa5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441865,
+    "ast_hash": "3eee9610349b75ab962ceea35a27b76e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441885,
+    "ast_hash": "80b23c1ef550f8c773543768e04e50f6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441904,
+    "ast_hash": "279b10d5deea9ef28f8205e7ee9bcc48",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441923,
+    "ast_hash": "6d9c3f3d21541a06d51f28b56f3b9277",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441944,
+    "ast_hash": "71e9a1485b38f90a333deb49af2d099c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844196,
+    "ast_hash": "4315be004a6bcb221442ff1a3cc98a6a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8441982,
+    "ast_hash": "09fc8ca29899052e7900afcaa65192d6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442001,
+    "ast_hash": "7cf962bbbd06f33367e37ed12b85514d",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844202,
+    "ast_hash": "6344fb4e7108c9851a31bf0fb9f340b6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442037,
+    "ast_hash": "ae9a1628f7ab0af52be4c77bd962c0a0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442059,
+    "ast_hash": "68cb662b11207e42b88404f456c8fa59",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442075,
+    "ast_hash": "3529b3ee4da1c38305b409dbaaddc2c0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442094,
+    "ast_hash": "17089be9ebcd820bb20b41721c2bf361",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442113,
+    "ast_hash": "ceba5f9b8bb1862e605eae0245f6f780",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442132,
+    "ast_hash": "0d6c05e374e82ed901952d649c79fb6b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442154,
+    "ast_hash": "2fa8266fa783e4ea1d7dd105b16e3a83",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844217,
+    "ast_hash": "440e1358a864e38df39be8e9dc5ccaa1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844219,
+    "ast_hash": "0b01b32bdaf53c956cb31c5201c4899a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442209,
+    "ast_hash": "db50f07f8a6aaa379eac8ddf37cfbbd6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442228,
+    "ast_hash": "9c5d6a5f68b7a9d39839d5d6219f56a7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_studio/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442247,
+    "ast_hash": "927bf1855fb3e552089b7a73fef9f320",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442268,
+    "ast_hash": "74e1c5df0243126d79313b3bf26eba9a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844229,
+    "ast_hash": "c882015548ef1337e98737371aac0dbe",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442307,
+    "ast_hash": "491ac15fce749903d4f24b2b49d1cb10",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442328,
+    "ast_hash": "bb54308530cd08e291c12dad17e0b99a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442345,
+    "ast_hash": "333c9aa844085a126b549cfcaf828a4e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442364,
+    "ast_hash": "c1be39b08791679246709d03bc7c19c8",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442383,
+    "ast_hash": "8e2c933a060fb1a0ad226ae436dcf495",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442404,
+    "ast_hash": "d515fc8f5d1969ed39ee09b800cd0cce",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442445,
+    "ast_hash": "56117066c7795cdddd1fcd92fad7ec34",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/bishop_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442469,
+    "ast_hash": "4a60ab3f743136413111ad993038067b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442485,
+    "ast_hash": "1d7d3d3c089f920a0fe325005c356aae",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442507,
+    "ast_hash": "760f54fa855c1aae8599282b57b3021b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442523,
+    "ast_hash": "e0292225b14ad2dc4e2a5a5709929ea9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442547,
+    "ast_hash": "1fd2ceea8e20ae05e1a9ea5f172dff50",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442564,
+    "ast_hash": "eae62a56aab49b7228eb1fc61f5685e2",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442585,
+    "ast_hash": "3334a2ae3f3465b756c31c7fda3b0ca0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442607,
+    "ast_hash": "fd93bd499dc9c3c9989776a649761d13",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442624,
+    "ast_hash": "2b3a023b69a54f873804c50e411a884e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442645,
+    "ast_hash": "8e0ea12dc5d5adba58c23b204bfc550e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/king_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442662,
+    "ast_hash": "4e149591d726727cc84d18f3164db2f5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442683,
+    "ast_hash": "2980ec14f835eb1e3f3e562ef65b58cc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84427,
+    "ast_hash": "5e92dcdc92f411c920b0921929ddaa33",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442721,
+    "ast_hash": "fb89b93027f362c5c635af124049b202",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442738,
+    "ast_hash": "cccb895cba5612c91c38ab0f546faf8c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844276,
+    "ast_hash": "59007b1cdfd5d9459868f6ddc24515e7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844278,
+    "ast_hash": "290f49fe6b01e55440267779f2a693e3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442798,
+    "ast_hash": "0e328e8e14e1b98c267a696c26a8d1a7",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844282,
+    "ast_hash": "806fca07aa211350f1fff5bfa50e1a60",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442838,
+    "ast_hash": "5851d753ae6fe988c9f9316337557aa9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/knight_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442857,
+    "ast_hash": "7c36ab857fe76d3fd556f21b739ebc20",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442876,
+    "ast_hash": "9d9cd558c45fa204047225266cb015cf",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442895,
+    "ast_hash": "168ba46e49241d6bae490acd992e041b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442917,
+    "ast_hash": "df4a9cc5ee9f3a97126b198697aab4f4",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442934,
+    "ast_hash": "f6ce8c10582d1e9f229c58b4ccd3c65a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442955,
+    "ast_hash": "a05d58ac8dabe6b4da184bd402a14add",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442974,
+    "ast_hash": "38bd9bf9995f47d25c26658157367cbb",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8442996,
+    "ast_hash": "281864fc7096e01938edeb74630d3ee0",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443012,
+    "ast_hash": "9723337d4a54af218affa64e5cb4b84f",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443031,
+    "ast_hash": "17f5837906fb885afd4fe365c1174fbe",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/pawn_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844305,
+    "ast_hash": "e4e85be04e3b3163b987c06bb6ef31df",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443072,
+    "ast_hash": "7336d516350660a0d1a879a897f5c65a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443093,
+    "ast_hash": "146650d16c3638c437e7056b41e96f35",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844311,
+    "ast_hash": "392d3335463f788ef49900f514035c32",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844313,
+    "ast_hash": "f5ccebd48f381404b0b6cd97616d8c7e",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443146,
+    "ast_hash": "ebc15fec51e44e9a811a5c7fe73d2258",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443167,
+    "ast_hash": "730583d473565eaf5ccc79d54b97d47b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443186,
+    "ast_hash": "2daa18f5109209ed27d3a716ad886d72",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443205,
+    "ast_hash": "e0db9e70d967a4955024932189b2aff3",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443222,
+    "ast_hash": "2551740ed1caebb165cb2f2205093a68",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/queen_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443244,
+    "ast_hash": "a8fbb63ab75033135421d48b058d8536",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_dark_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443265,
+    "ast_hash": "6f2f55095e5619e32798000f4ba89214",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_dark_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443282,
+    "ast_hash": "6a39cf63ee55ea7f94230efab0be5397",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_dark_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.84433,
+    "ast_hash": "07790a41c0e2ef2c0c8e6fc2b2f7ae5c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_dark_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844332,
+    "ast_hash": "78cb3d0ac350919e8b03d1a09868b629",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_dark_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443341,
+    "ast_hash": "e1141250cd10d1142be1c1b20d7ffc24",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_light_16-bit.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443358,
+    "ast_hash": "937a9c0fc0500334c5260d1a11377108",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_light_16-bit_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443377,
+    "ast_hash": "a34ae50aa246edd6d9675820b241ed3b",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_light_nopalette.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443396,
+    "ast_hash": "2e89e16ad4c845530224544de1e32679",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_light_voyager.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.8443418,
+    "ast_hash": "1327dd2d6f98111bb1356174652fcdb1",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/sprite/96px_sun/rook_light_voyager_dither.png": {
+    "mtime": 1788700148.0,
+    "seen": 1798128862.844344,
+    "ast_hash": "452d9492b66b931f567e22009c38749a",
+    "semantic_hash": ""
   }
 }

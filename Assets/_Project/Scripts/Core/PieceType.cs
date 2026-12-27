@@ -11,6 +11,7 @@ namespace Chess.Core
         Bishop,
         Rook,
         Queen,
-        King
+        King,
+        Custom
     }
 }

@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Chess.Core;
+using Chess.Data;
 using UnityEngine;
 
 namespace Chess.Presentation
@@ -15,6 +16,13 @@ namespace Chess.Presentation
         [SerializeField] private Sprite[] blackSprites = new Sprite[6];
 
         [SerializeField] private Color highlightColor = new Color(0.3f, 0.8f, 0.3f, 0.5f);
+        
+        // Les pièces spéciales que cette vue sait dessiner.
+        [SerializeField] private PieceDefinitionAsset[] customPieces = new PieceDefinitionAsset[0];
+
+        // Pour retrouver l'asset (et donc le sprite) d'une définition.
+        private readonly Dictionary<PieceDefinition, PieceDefinitionAsset> customAssets =
+            new Dictionary<PieceDefinition, PieceDefinitionAsset>();
 
         private readonly List<GameObject> highlightObjects = new List<GameObject>();
         private readonly List<GameObject> pieceObjects = new List<GameObject>();
@@ -27,6 +35,14 @@ namespace Chess.Presentation
         private void Start()
         {
             CreateSquare(Board.DefaultSize);
+        }
+        private void Awake()
+        {
+            foreach (PieceDefinitionAsset asset in customPieces)
+            {
+                if (asset != null)
+                    customAssets[asset.ToDefinition()] = asset;   // clé : la définition ; valeur : l'asset
+            }
         }
 
         public void Refresh(Board board)
@@ -51,8 +67,17 @@ namespace Chess.Presentation
 
         private Sprite GetSprite(Piece piece)
         {
-            Sprite[] sprites = piece.Side == Side.White ? whiteSprites : blackSprites;
+            if (piece.Type == PieceType.Custom)
+            {
+                if (customAssets.TryGetValue(piece.Definition, out PieceDefinitionAsset asset))
+                    return asset.GetSprite(piece.Side);
 
+                Debug.LogWarning($"Aucun asset dans Custom Pieces pour « {piece.Definition.Name} ».");
+                return null;
+            }
+
+            // Pièce classique : comme avant.
+            Sprite[] sprites = piece.Side == Side.White ? whiteSprites : blackSprites;
             return sprites[(int)piece.Type];
         }
 

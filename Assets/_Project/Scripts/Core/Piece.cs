@@ -12,6 +12,8 @@ namespace Chess.Core
         public Side Side { get; }
         /// <summary>Utile pour le premier double pas du pion.</summary>
         public bool HasMoved { get; set; }
+
+        public bool HasShield { get; set; }
         
         public PieceType Type=> Definition.Type;
         
@@ -23,6 +25,7 @@ namespace Chess.Core
             
             Definition = definition;
             Side = side;
+            HasShield = definition.Has<ArmoredAbility>();
         }
         public Piece(PieceType type, Side side): this(StandardPieces.For(type), side){ }
         public override string ToString() => $"{Side} {Type}";

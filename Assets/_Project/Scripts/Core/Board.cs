@@ -83,29 +83,42 @@ namespace Chess.Core
         public MoveRecord MakeMove(Move move)
         {
             Piece moving = Get(move.From);
-            
+
             if (moving == null)
                 throw new InvalidOperationException($"Aucune pièce en {move.From} pour jouer {move}.");
             Piece captured = Get(move.To);
-            
+
+            if (captured != null && captured.HasShield)
+            {
+                captured.HasShield = false;
+                return new MoveRecord(move, moving, null, brokeShield: true);
+            }
+
             Set(move.To, moving);
             Set(move.From, null);
+
             //Promotion
             if (moving.Type == PieceType.Pawn)
             {
-                int lastRank =moving.Side == Side.White ?Size - 1 : 0;
-                if(move.To.Rank== lastRank)
+                int lastRank = moving.Side == Side.White ? Size - 1 : 0;
+                if (move.To.Rank == lastRank)
                     Set(move.To, new Piece(PieceType.Queen, moving.Side));
             }
-            
+
             return new MoveRecord(move, moving, captured);
         }
 
         public void UndoMove(MoveRecord record)
         {
-           Set(record.Move.From, record.Moved);
-           
-           Set(record.Move.To, record.Captured);
+            if (record.BrokeShield)
+            {
+                Get(record.Move.To).HasShield = true;
+                return;
+            }
+
+            Set(record.Move.From, record.Moved);
+
+            Set(record.Move.To, record.Captured);
         }
     }
 }

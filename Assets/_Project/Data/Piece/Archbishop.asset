@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6706348f0ec404e4dbbca51b68de7671, type: 3}
+  m_Name: Archbishop
+  m_EditorClassIdentifier: Chess.Data::Chess.Data.PieceDefinitionAsset
+  displayName: "Archev\xEAque"
+  value: 7
+  jumps:
+  - {x: 1, y: 2}
+  - {x: 2, y: 1}
+  - {x: 2, y: -1}
+  - {x: 1, y: -2}
+  - {x: -1, y: -2}
+  - {x: -2, y: -1}
+  - {x: -2, y: 1}
+  - {x: -1, y: 2}
+  slides:
+  - {x: 1, y: 1}
+  - {x: 1, y: -1}
+  - {x: -1, y: 1}
+  - {x: -1, y: -1}
+  whiteSprite: {fileID: -8905614280462344648, guid: a4c9b8f417302304e99bc052018fd45b, type: 3}
+  blackSprite: {fileID: 2551780768457357775, guid: cbfe1c26886f6234da1f5e745452cd91, type: 3}

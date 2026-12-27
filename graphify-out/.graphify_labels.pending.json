@@ -1,0 +1,23 @@
+{
+  "8": "com.unity.collab-proxy",
+  "13": "com.unity.collections@2.4.3",
+  "14": "com.unity.nuget.mono-cecil@1.11.5",
+  "15": "dependencies",
+  "16": "dependencies",
+  "17": "com.unity.2d.common@15.0.0",
+  "18": "com.unity.2d.psdimporter",
+  "19": "com.unity.modules.physics2d@1.0.0",
+  "21": "MoveGenerator.GetMoves",
+  "22": "com.unity.modules.imgui@1.0.0",
+  "23": "com.unity.modules.imageconversion@1.0.0",
+  "24": "com.unity.modules.ui@1.0.0",
+  "25": "com.unity.2d.sprite@1.0.0",
+  "27": "packages-lock.json",
+  "30": "com.unity.modules.assetbundle",
+  "31": "com.unity.modules.audio@1.0.0",
+  "32": "com.unity.2d.tooling",
+  "33": "com.unity.burst@1.8.4",
+  "35": "com.unity.mathematics@1.2.6",
+  "36": "com.unity.modules.tetgen",
+  "37": "com.unity.modules.umbra"
+}
