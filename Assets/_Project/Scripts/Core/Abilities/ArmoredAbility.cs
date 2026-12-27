@@ -1,4 +1,3 @@
-using UnityEngine;
 
 namespace Chess.Core
 {

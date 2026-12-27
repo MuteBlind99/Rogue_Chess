@@ -1,4 +1,3 @@
-using UnityEngine;
 using Chess.Core;
 using System.Collections.Generic;
 
