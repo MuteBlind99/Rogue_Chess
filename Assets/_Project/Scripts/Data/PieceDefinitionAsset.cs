@@ -1,5 +1,6 @@
 using Chess.Core;
 using UnityEngine;
+using System.Collections.Generic;
 
 namespace Chess.Data
 {
@@ -8,6 +9,8 @@ namespace Chess.Data
     {
         [SerializeField] private string displayName = "Nouvelle pièce";
         [SerializeField] private int value = 3;
+        
+        [SerializeField] private AbilityAsset[] abilities = new AbilityAsset[0];
         
         [SerializeField] private Vector2Int[] jumps = new Vector2Int[0];
         [SerializeField] private Vector2Int[] slides = new Vector2Int[0];
@@ -21,7 +24,7 @@ namespace Chess.Data
         {
             if (cached == null)
             {
-                cached = new PieceDefinition(displayName, PieceType.Custom,value, ToCoords(jumps), ToCoords(slides));
+                cached = new PieceDefinition(displayName, PieceType.Custom,value, ToCoords(jumps), ToCoords(slides), CreateAbilities());
             }
             return cached;
         }
@@ -46,7 +49,20 @@ namespace Chess.Data
             return coords;
             
         }
+        private Ability[] CreateAbilities()
+        {
+            var result = new List<Ability>();
+            
+            if (abilities==null)
+                return result.ToArray();
 
+            foreach (AbilityAsset asset in abilities)
+            {
+                if (asset != null)
+                    result.Add(asset.CreateAbility());
+            }
+            return result.ToArray();
+        }
     }
 
 }

@@ -16,9 +16,13 @@ namespace Chess.Presentation
         [SerializeField] private Sprite[] blackSprites = new Sprite[6];
 
         [SerializeField] private Color highlightColor = new Color(0.3f, 0.8f, 0.3f, 0.5f);
-        
+
+
         // Les pièces spéciales que cette vue sait dessiner.
         [SerializeField] private PieceDefinitionAsset[] customPieces = new PieceDefinitionAsset[0];
+
+        [SerializeField] private Sprite shieldSprite;
+        [SerializeField] private Color shieldColor = new Color(0.4f, 0.7f, 1f);
 
         // Pour retrouver l'asset (et donc le sprite) d'une définition.
         private readonly Dictionary<PieceDefinition, PieceDefinitionAsset> customAssets =
@@ -36,12 +40,13 @@ namespace Chess.Presentation
         {
             CreateSquare(Board.DefaultSize);
         }
+
         private void Awake()
         {
             foreach (PieceDefinitionAsset asset in customPieces)
             {
                 if (asset != null)
-                    customAssets[asset.ToDefinition()] = asset;   // clé : la définition ; valeur : l'asset
+                    customAssets[asset.ToDefinition()] = asset; // clé : la définition ; valeur : l'asset
             }
         }
 
@@ -62,7 +67,23 @@ namespace Chess.Presentation
                 sr.sortingOrder = 2;
 
                 pieceObjects.Add(pieceObject);
+                if (piece.HasShield)
+                    AddShieldIndicator(pieceObject.transform);
             }
+        }
+
+        private void AddShieldIndicator(Transform pieceransform)
+        {
+            GameObject shield = new GameObject("Shield");
+
+            shield.transform.SetParent(pieceransform, false);
+            shield.transform.localPosition = new Vector3(0.3f, 0.3f, 0f);
+            shield.transform.localScale = new Vector3(0.3f, 0.3f, 1f);
+
+            SpriteRenderer sr = shield.AddComponent<SpriteRenderer>();
+            sr.sprite = shieldSprite;
+            sr.color = shieldColor;
+            sr.sortingOrder = 3;
         }
 
         private Sprite GetSprite(Piece piece)

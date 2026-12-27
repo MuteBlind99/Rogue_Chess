@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6706348f0ec404e4dbbca51b68de7671, type: 3}
+  m_Name: ArmoredRook
+  m_EditorClassIdentifier: Chess.Data::Chess.Data.PieceDefinitionAsset
+  displayName: "Tour blind\xE9e"
+  value: 7
+  abilities:
+  - {fileID: 11400000, guid: c7d21d7d891d8d64896c7044fe488213, type: 2}
+  jumps: []
+  slides:
+  - {x: 0, y: 1}
+  - {x: 0, y: -1}
+  - {x: 1, y: 0}
+  - {x: -1, y: 0}
+  whiteSprite: {fileID: -290544926812052442, guid: 078d12858ecc1c04f9308c0ade5f8329, type: 3}
+  blackSprite: {fileID: 151559796432998755, guid: cd558a7d5a1f51d40b355bf2787ac07f, type: 3}

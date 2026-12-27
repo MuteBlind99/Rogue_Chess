@@ -15,6 +15,7 @@ namespace Chess.Presentation
         [SerializeField] private float aiDelay = 0.6f;
         [SerializeField, Range(1, 4)] private int aiDepth = 3;
         [SerializeField] private PieceDefinitionAsset testPiece;
+        [SerializeField] private Side testPieceSide = Side.White;
 
         private GameState _game;
 
@@ -29,7 +30,14 @@ namespace Chess.Presentation
             Board board = Board.CreateStandard();
 
             if (testPiece != null)
-                board.Set(Coord.Parse("b1"), new Piece(testPiece.ToDefinition(), Side.White));
+            {
+                //board.Set(Coord.Parse("b1"), new Piece(testPiece.ToDefinition(), Side.White));
+                
+                // b1 pour les blancs, b8 pour les noirs : à la place d'un cavalier.
+                Coord square = testPieceSide == Side.White ? Coord.Parse("b1") : Coord.Parse("b8");
+                board.Set(square, new Piece(testPiece.ToDefinition(), testPieceSide));
+            }
+                
 
             _game = new GameState(board);
             boardView.Refresh(_game.Board);

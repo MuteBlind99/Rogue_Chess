@@ -289,7 +289,8 @@ MonoBehaviour:
   aiSide: 1
   aiDelay: 0.8
   aiDepth: 3
-  testPiece: {fileID: 11400000, guid: 3b1c53a2b7aa5f943a121c678b4b7732, type: 2}
+  testPiece: {fileID: 11400000, guid: 1b792cca823fbda4ca68268f47cd895f, type: 2}
+  testPieceSide: 1
 --- !u!4 &178483009
 Transform:
   m_ObjectHideFlags: 0
@@ -357,6 +358,10 @@ MonoBehaviour:
   customPieces:
   - {fileID: 11400000, guid: a361ef8898e92654a8e7135b52deebae, type: 2}
   - {fileID: 11400000, guid: 3b1c53a2b7aa5f943a121c678b4b7732, type: 2}
+  - {fileID: 11400000, guid: 1b792cca823fbda4ca68268f47cd895f, type: 2}
+  - {fileID: 11400000, guid: 9ac7b5a232811554c981a4b885d59954, type: 2}
+  shieldSprite: {fileID: -2413806693520163455, guid: 8fbe1080765ae4c4f87efedd37d8ea49, type: 3}
+  shieldColor: {r: 0.4, g: 0.7, b: 1, a: 1}
 --- !u!4 &633378442
 Transform:
   m_ObjectHideFlags: 0
