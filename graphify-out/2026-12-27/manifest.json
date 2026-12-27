@@ -24,10 +24,10 @@
     "semantic_hash": "62bf6bacdd8814c073d8d9329c67c384"
   },
   "Assets/_Project/Scripts/Core/Board.cs": {
-    "mtime": 1794559964.0,
-    "seen": 1798123842.64619,
-    "ast_hash": "1613f9a871340a72dbbc5f49cd95c1a1",
-    "semantic_hash": "1613f9a871340a72dbbc5f49cd95c1a1"
+    "mtime": 1798376462.0,
+    "seen": 1798376904.1403265,
+    "ast_hash": "e8ba80808234e34c7056dc4ef399dbd4",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/Coord.cs": {
     "mtime": 1794401808.0,
@@ -48,28 +48,28 @@
     "semantic_hash": "eff94d35f0f2708cf33282a0ed9513a2"
   },
   "Assets/_Project/Scripts/Core/MoveGenerator.cs": {
-    "mtime": 1798128310.0,
-    "seen": 1798128862.8434017,
-    "ast_hash": "9d909ce34ef4a53d646ed5d3617f2489",
+    "mtime": 1798216004.0,
+    "seen": 1798376904.1403344,
+    "ast_hash": "f119c129a94371a1b5e0690f1eaca0ba",
     "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/MoveRecord.cs": {
-    "mtime": 1794402458.0,
-    "seen": 1798123842.6461985,
-    "ast_hash": "18369a6663953ecbfc052970720e7016",
-    "semantic_hash": "18369a6663953ecbfc052970720e7016"
+    "mtime": 1798376156.0,
+    "seen": 1798376904.140336,
+    "ast_hash": "eb7b98a7dac22c7b277f38b5b5435148",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/Piece.cs": {
-    "mtime": 1798127802.0,
-    "seen": 1798128862.843407,
-    "ast_hash": "6a481a53d1268394a9c8a62df97a519f",
+    "mtime": 1798376078.0,
+    "seen": 1798376904.1403377,
+    "ast_hash": "919e91ec07ceb226ff0f4a0269042ab3",
     "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/PieceType.cs": {
-    "mtime": 1794401808.0,
-    "seen": 1798123842.6462023,
-    "ast_hash": "f9539a0f9ec7dfe13c61600ef01dbe61",
-    "semantic_hash": "f9539a0f9ec7dfe13c61600ef01dbe61"
+    "mtime": 1798129248.0,
+    "seen": 1798376904.140341,
+    "ast_hash": "cc0225a7900ee2b6be3edca059a8a819",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/Side.cs": {
     "mtime": 1794401808.0,
@@ -78,16 +78,16 @@
     "semantic_hash": "ecabecb82f8f38c27532e59006820314"
   },
   "Assets/_Project/Scripts/Presentation/BoardView.cs": {
-    "mtime": 1794927882.0,
-    "seen": 1798123842.6462057,
-    "ast_hash": "8a92963fd9630e174eb3617a527784e1",
-    "semantic_hash": "8a92963fd9630e174eb3617a527784e1"
+    "mtime": 1798135556.0,
+    "seen": 1798376904.1403475,
+    "ast_hash": "1eab72893dad2beaf5d81e650191813e",
+    "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Presentation/GameController.cs": {
-    "mtime": 1795622924.0,
-    "seen": 1798123842.6462076,
-    "ast_hash": "1745011b3051ae84e0a307486179bb50",
-    "semantic_hash": "1745011b3051ae84e0a307486179bb50"
+    "mtime": 1798135734.0,
+    "seen": 1798376904.140349,
+    "ast_hash": "12c801a922f9081a4e42c448c4c9ed6a",
+    "semantic_hash": ""
   },
   "Assets/_Project/Tests/Tests/BoardMoveTests.cs": {
     "mtime": 1794561456.0,
@@ -186,9 +186,9 @@
     "semantic_hash": "7db6fc36548ba020ec9021dfbe6fc71e"
   },
   "Assets/_Project/Scripts/Core/PieceDefinition.cs": {
-    "mtime": 1798127218.0,
-    "seen": 1798128862.8434098,
-    "ast_hash": "4dac5f3f5da9994e3d4213330c1bbbd8",
+    "mtime": 1798215870.0,
+    "seen": 1798376904.1403394,
+    "ast_hash": "f658a6aa2afe89938d9599d680bbcaff",
     "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Core/StandardPieces.cs": {
@@ -2799,6 +2799,42 @@
     "mtime": 1788700148.0,
     "seen": 1798128862.844344,
     "ast_hash": "452d9492b66b931f567e22009c38749a",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Core/Abilities/Ability.cs": {
+    "mtime": 1798215858.0,
+    "seen": 1798376904.14032,
+    "ast_hash": "3dd0e24cdfd30399af0260f5f1e6c511",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Core/Abilities/ArmoredAbility.cs": {
+    "mtime": 1798375906.0,
+    "seen": 1798376904.1403224,
+    "ast_hash": "ace7c43b14ad73625b4d3ae5d6d97c40",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Core/Abilities/GhostAbility.cs": {
+    "mtime": 1798215858.0,
+    "seen": 1798376904.140324,
+    "ast_hash": "20b6afe6ec939a3d1625d4b9355f8ab5",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Data/PieceDefinitionAsset.cs": {
+    "mtime": 1798135212.0,
+    "seen": 1798376904.1403456,
+    "ast_hash": "12ef58dc340729762e02135009e17692",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Tests/Tests/AbiliyTests.cs": {
+    "mtime": 1798376618.0,
+    "seen": 1798376904.14035,
+    "ast_hash": "f6144543c20afc6455118bb72a70fbb6",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Tests/Tests/FairyPiecesTests.cs": {
+    "mtime": 1798129602.0,
+    "seen": 1798376904.1403582,
+    "ast_hash": "32487c0a326b7055f0459c6b9746b590",
     "semantic_hash": ""
   }
 }

@@ -78,15 +78,15 @@
     "semantic_hash": "ecabecb82f8f38c27532e59006820314"
   },
   "Assets/_Project/Scripts/Presentation/BoardView.cs": {
-    "mtime": 1798135556.0,
-    "seen": 1798376904.1403475,
-    "ast_hash": "1eab72893dad2beaf5d81e650191813e",
+    "mtime": 1798378336.0,
+    "seen": 1798379516.6849656,
+    "ast_hash": "a8eab563af90c648bec5be3c1f1850e6",
     "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Presentation/GameController.cs": {
-    "mtime": 1798135734.0,
-    "seen": 1798376904.140349,
-    "ast_hash": "12c801a922f9081a4e42c448c4c9ed6a",
+    "mtime": 1798378464.0,
+    "seen": 1798379516.6849678,
+    "ast_hash": "a8f8c9e0ce38de0f10af6005fbbdd57d",
     "semantic_hash": ""
   },
   "Assets/_Project/Tests/Tests/BoardMoveTests.cs": {
@@ -2820,9 +2820,9 @@
     "semantic_hash": ""
   },
   "Assets/_Project/Scripts/Data/PieceDefinitionAsset.cs": {
-    "mtime": 1798135212.0,
-    "seen": 1798376904.1403456,
-    "ast_hash": "12ef58dc340729762e02135009e17692",
+    "mtime": 1798377896.0,
+    "seen": 1798379516.684964,
+    "ast_hash": "367e81efe616317fd3ad272a87ad2854",
     "semantic_hash": ""
   },
   "Assets/_Project/Tests/Tests/AbiliyTests.cs": {
@@ -2835,6 +2835,30 @@
     "mtime": 1798129602.0,
     "seen": 1798376904.1403582,
     "ast_hash": "32487c0a326b7055f0459c6b9746b590",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Data/AbilityAsset.cs": {
+    "mtime": 1798377466.0,
+    "seen": 1798379516.6849568,
+    "ast_hash": "cd1f4a189ac80307e4fe3984b34da9a9",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Data/ArmoredAbilityAsset.cs": {
+    "mtime": 1798377496.0,
+    "seen": 1798379516.6849592,
+    "ast_hash": "6af59fcb0871a12d52053212dcc445fc",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Scripts/Data/GhostAbilityAsset.cs": {
+    "mtime": 1798377480.0,
+    "seen": 1798379516.6849613,
+    "ast_hash": "11b9b731b97c6f829a7e96309018564c",
+    "semantic_hash": ""
+  },
+  "Assets/_Project/Pieces/Circle.png": {
+    "mtime": 1791275882.0,
+    "seen": 1798379516.6850083,
+    "ast_hash": "0331da0b75ec42aa7ae3b940ac7ca6a1",
     "semantic_hash": ""
   }
 }

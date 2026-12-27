@@ -289,8 +289,8 @@ MonoBehaviour:
   aiSide: 1
   aiDelay: 0.8
   aiDepth: 3
-  testPiece: {fileID: 11400000, guid: 1b792cca823fbda4ca68268f47cd895f, type: 2}
-  testPieceSide: 1
+  testPiece: {fileID: 11400000, guid: 9ac7b5a232811554c981a4b885d59954, type: 2}
+  testPieceSide: 0
 --- !u!4 &178483009
 Transform:
   m_ObjectHideFlags: 0
