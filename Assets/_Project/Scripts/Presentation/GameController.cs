@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using Chess.AI;
@@ -17,6 +18,8 @@ namespace Chess.Presentation
         [SerializeField] private PieceDefinitionAsset testPiece;
         [SerializeField] private Side testPieceSide = Side.White;
 
+        public event Action<bool> BattleEnded;
+
         private GameState _game;
 
         private Coord? _selected;
@@ -25,9 +28,9 @@ namespace Chess.Presentation
 
         private bool _aiThinking;
 
-        private void Start()
+        public void StartBattle(Board board)
         {
-            Board board = Board.CreateStandard();
+            //Board board = Board.CreateStandard();
 
             if (testPiece != null)
             {
@@ -37,15 +40,17 @@ namespace Chess.Presentation
                 Coord square = testPieceSide == Side.White ? Coord.Parse("b1") : Coord.Parse("b8");
                 board.Set(square, new Piece(testPiece.ToDefinition(), testPieceSide));
             }
-                
+            StopAllCoroutines();
+            _aiThinking = false;
 
             _game = new GameState(board);
+            Deselect();
             boardView.Refresh(_game.Board);
         }
 
         private void Update()
         {
-            if (_game.IsOver)
+            if (_game ==null || _game.IsOver)
                 return;
 
             if (_game.SideToMove == aiSide)
@@ -59,7 +64,7 @@ namespace Chess.Presentation
             if (Mouse.current == null || !Mouse.current.leftButton.wasPressedThisFrame)
                 return;
 
-            Coord clicked = ScreenToCoord();
+            Coord clicked = boardView.ScreenToCoord();
             if (!_game.Board.Contains(clicked))
             {
                 Deselect();
@@ -125,16 +130,21 @@ namespace Chess.Presentation
             boardView.Refresh(_game.Board);
 
             if (_game.IsOver)
+            {
+                bool playerWon = _game.Winner == aiSide.Opponent();
                 Debug.Log($"Partie terminée : victoire des {_game.Winner}");
+                Debug.Log(playerWon ? "Combat gagné !" : "Combat perdu.");
+                BattleEnded?.Invoke(playerWon);
+            }
         }
 
-        private Coord ScreenToCoord()
-        {
-            Vector2 screen = Mouse.current.position.ReadValue();
-
-            Vector3 world = Camera.main.ScreenToWorldPoint(new Vector3(screen.x, screen.y, 0f));
-
-            return new Coord(Mathf.RoundToInt(world.x), Mathf.RoundToInt(world.y));
-        }
+        // private Coord ScreenToCoord()
+        // {
+        //     Vector2 screen = Mouse.current.position.ReadValue();
+        //
+        //     Vector3 world = Camera.main.ScreenToWorldPoint(new Vector3(screen.x, screen.y, 0f));
+        //
+        //     return new Coord(Mathf.RoundToInt(world.x), Mathf.RoundToInt(world.y));
+        // }
     }
 }

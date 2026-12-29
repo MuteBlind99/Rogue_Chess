@@ -1,8 +1,9 @@
-using System;
+using System.Linq;
 using System.Collections.Generic;
 using Chess.Core;
 using Chess.Data;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 namespace Chess.Presentation
 {
@@ -25,11 +26,12 @@ namespace Chess.Presentation
         [SerializeField] private Color shieldColor = new Color(0.4f, 0.7f, 1f);
 
         // Pour retrouver l'asset (et donc le sprite) d'une définition.
-        private readonly Dictionary<PieceDefinition, PieceDefinitionAsset> customAssets =
+        private readonly Dictionary<PieceDefinition, PieceDefinitionAsset> _customAssets =
             new Dictionary<PieceDefinition, PieceDefinitionAsset>();
 
-        private readonly List<GameObject> highlightObjects = new List<GameObject>();
-        private readonly List<GameObject> pieceObjects = new List<GameObject>();
+        private readonly List<GameObject> _highlightObjects = new List<GameObject>();
+        private readonly List<GameObject> _pieceObjects = new List<GameObject>();
+        
 
         public static Vector3 ToWorld(Coord c)
         {
@@ -46,15 +48,15 @@ namespace Chess.Presentation
             foreach (PieceDefinitionAsset asset in customPieces)
             {
                 if (asset != null)
-                    customAssets[asset.ToDefinition()] = asset; // clé : la définition ; valeur : l'asset
+                    _customAssets[asset.ToDefinition()] = asset; // clé : la définition ; valeur : l'asset
             }
         }
 
         public void Refresh(Board board)
         {
-            foreach (GameObject obj in pieceObjects)
+            foreach (GameObject obj in _pieceObjects)
                 Destroy(obj);
-            pieceObjects.Clear();
+            _pieceObjects.Clear();
 
             foreach (var (coord, piece) in board.AllPieces())
             {
@@ -66,7 +68,7 @@ namespace Chess.Presentation
                 sr.sprite = GetSprite(piece);
                 sr.sortingOrder = 2;
 
-                pieceObjects.Add(pieceObject);
+                _pieceObjects.Add(pieceObject);
                 if (piece.HasShield)
                     AddShieldIndicator(pieceObject.transform);
             }
@@ -90,7 +92,7 @@ namespace Chess.Presentation
         {
             if (piece.Type == PieceType.Custom)
             {
-                if (customAssets.TryGetValue(piece.Definition, out PieceDefinitionAsset asset))
+                if (_customAssets.TryGetValue(piece.Definition, out PieceDefinitionAsset asset))
                     return asset.GetSprite(piece.Side);
 
                 Debug.LogWarning($"Aucun asset dans Custom Pieces pour « {piece.Definition.Name} ».");
@@ -126,28 +128,41 @@ namespace Chess.Presentation
 
         public void ShowHighlights(List<Move> moves)
         {
+            // De chaque coup, on ne garde que sa case d'arrivée.
+            ShowSquareHighlights(moves.Select(move => move.To));
+        }
+
+        /// <summary>Surligne une liste de cases.</summary>
+        public void ShowSquareHighlights(IEnumerable<Coord> squares)
+        {
             ClearHighlights();
 
-            foreach (Move move in moves)
+            foreach (Coord square in squares)
             {
-                GameObject highlight = new GameObject($"Hightlight {move.To}");
+                GameObject highlight = new GameObject($"Highlight {square}");
                 highlight.transform.SetParent(transform);
-                highlight.transform.position = ToWorld(move.To);
+                highlight.transform.position = ToWorld(square);
 
                 SpriteRenderer sr = highlight.AddComponent<SpriteRenderer>();
                 sr.sprite = squareSprite;
                 sr.color = highlightColor;
-                sr.sortingOrder = 1;
+                sr.sortingOrder = 1;   // au-dessus des cases, sous les pièces
 
-                highlightObjects.Add(highlight);
+                _highlightObjects.Add(highlight);
             }
         }
 
         public void ClearHighlights()
         {
-            foreach (GameObject obj in highlightObjects)
+            foreach (GameObject obj in _highlightObjects)
                 Destroy(obj);
-            highlightObjects.Clear();
+            _highlightObjects.Clear();
+        }
+        public Coord ScreenToCoord()
+        {
+            Vector2 screen = Mouse.current.position.ReadValue();
+            Vector3 world = Camera.main.ScreenToWorldPoint(new Vector3(screen.x, screen.y, 0f));
+            return new Coord(Mathf.RoundToInt(world.x), Mathf.RoundToInt(world.y));
         }
     }
 }
