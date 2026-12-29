@@ -137,7 +137,14 @@ namespace Chess.Presentation
                 BattleEnded?.Invoke(playerWon);
             }
         }
-
+        /// <summary>Arrête le combat : plus de clics, plus d'IA. Le plateau reste affiché.</summary>
+        public void StopBattle()
+        {
+            StopAllCoroutines();
+            _aiThinking = false;
+            _game = null;      // Update s'arrête dès sa première ligne
+            Deselect();
+        }
         // private Coord ScreenToCoord()
         // {
         //     Vector2 screen = Mouse.current.position.ReadValue();

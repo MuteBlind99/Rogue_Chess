@@ -1,25 +1,25 @@
-# Graph Report - Rogue Chess  (2026-12-27)
+# Graph Report - Rogue Chess  (2026-12-29)
 
 ## Corpus Check
-- 46 files · ~8,200 words
+- 48 files · ~8,948 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 595 file(s) not represented in the graph (top: .meta 540, .asset 39, .asmdef 8)
-- WARNING: 595 of 1077 files seen (55%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- Unclassified: 613 file(s) not represented in the graph (top: .meta 553, .asset 40, .asmdef 8)
+- WARNING: 613 of 1098 files seen (56%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 889 nodes · 1912 edges · 82 communities (39 shown, 43 thin omitted)
-- Extraction: 84% EXTRACTED · 16% INFERRED · 0% AMBIGUOUS · INFERRED: 303 edges (avg confidence: 0.85)
+- 919 nodes · 1987 edges · 79 communities (30 shown, 49 thin omitted)
+- Extraction: 84% EXTRACTED · 16% INFERRED · 0% AMBIGUOUS · INFERRED: 309 edges (avg confidence: 0.85)
 - Token cost: 38,906 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c060e68a`
+- Built from commit: `05a92d2c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Board & Greedy AI
 - Minimax AI & Coordinates
-- Core Script Modules
+- Chess.Core
 - com.unity.render-pipelines.core
 - com.unity.2d.tilemap@1.0.0
 - Lock: dt.app-ui
@@ -29,32 +29,27 @@
 - Lock: modules.cloth
 - Package Manifest A
 - Package Manifest B
-- com.unity.modules.accessibility
-- dependencies
+- PieceDefinitionAsset
+- com.unity.2d.sprite@1.0.0
 - com.unity.nuget.newtonsoft-json@3.2.1
-- com.unity.modules.imageconversion@1.0.0
+- Chess.Core.Tests
 - RunState
 - com.unity.2d.common@15.0.0
-- packages-lock.json
-- com.unity.modules.ai
-- Lock: ext.nunit
-- PieceDefinition
+- com.unity.burst@1.8.4
+- GameController.cs
+- GameController
+- Coord
 - com.unity.modules.terrain
 - com.unity.modules.physics2d@1.0.0
-- com.unity.2d.sprite@1.0.0
-- com.unity.2d.tooling
-- Lock: modules.subsystems
+- Coord
+- BoardView
+- PieceType
 - packages-lock.json
-- com.unity.modules.imgui@1.0.0
-- com.unity.2d.spriteshape
 - com.unity.modules.unitywebrequest@1.0.0
-- com.unity.2d.psdimporter
-- dependencies
-- com.unity.nuget.mono-cecil@1.11.5
-- dependencies
+- GhostAbility
 - com.unity.mathematics@1.2.6
 - com.unity.inputsystem
-- com.unity.modules.ui@1.0.0
+- com.unity.modules.imgui@1.0.0
 - Manifest: 2d.animation
 - Manifest: 2d.sprite
 - Manifest: 2d.spriteshape
@@ -104,12 +99,12 @@
 1. `Board` - 64 edges
 2. `Piece` - 58 edges
 3. `Chess.Core` - 30 edges
-4. `Coord` - 21 edges
-5. `Move` - 19 edges
-6. `BoardView` - 19 edges
+4. `BoardView` - 21 edges
+5. `Coord` - 21 edges
+6. `Move` - 19 edges
 7. `RunState` - 18 edges
-8. `GameState` - 17 edges
-9. `GameController` - 17 edges
+8. `GameController` - 17 edges
+9. `GameState` - 17 edges
 10. `PieceDefinition` - 16 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -117,29 +112,25 @@
   README.md → ProjectSettings/ProjectVersion.txt
 - `AbilityTests` --calls--> `ArmoredAbility`  [INFERRED]
   Assets/_Project/Tests/Tests/AbilityTests.cs → Assets/_Project/Scripts/Core/Abilities/ArmoredAbility.cs
-- `RunStateTests` --calls--> `ArmoredAbility`  [INFERRED]
-  Assets/_Project/Tests/Tests/RunStateTests.cs → Assets/_Project/Scripts/Core/Abilities/ArmoredAbility.cs
 - `FairyPiecesTests` --calls--> `PieceDefinition`  [INFERRED]
   Assets/_Project/Tests/Tests/FairyPiecesTests.cs → Assets/_Project/Scripts/Core/PieceDefinition.cs
-- `Piece` --references--> `PieceDefinition`  [EXTRACTED]
-  Assets/_Project/Scripts/Core/Piece.cs → Assets/_Project/Scripts/Core/PieceDefinition.cs
+- `RunStateTests` --calls--> `ArmoredAbility`  [INFERRED]
+  Assets/_Project/Tests/Tests/RunStateTests.cs → Assets/_Project/Scripts/Core/Abilities/ArmoredAbility.cs
+- `GameController` --references--> `BoardView`  [EXTRACTED]
+  Assets/_Project/Scripts/Presentation/GameController.cs → Assets/_Project/Scripts/Presentation/BoardView.cs
 
 ## Import Cycles
 - None detected.
 
-## Communities (82 total, 43 thin omitted)
+## Communities (79 total, 49 thin omitted)
 
 ### Community 0 - "Board & Greedy AI"
-Cohesion: 0.08
-Nodes (24): Board, Size, GameState, Board, IsOver, SideToMove, Winner, MoveGenerator (+16 more)
+Cohesion: 0.10
+Nodes (18): Board, Size, MoveGenerator, MoveRecord, Piece, Definition, HasMoved, HasShield (+10 more)
 
 ### Community 1 - "Minimax AI & Coordinates"
 Cohesion: 0.10
-Nodes (9): MinimaxAI, Coord, Move, Side, Black, White, SideExtensions, CoordTests (+1 more)
-
-### Community 2 - "Core Script Modules"
-Cohesion: 0.06
-Nodes (20): Evaluator, KingValue, GreedyAI, ArmoredAbility, Description, Name, GhostAbility, Description (+12 more)
+Nodes (13): MinimaxAI, GameState, Board, IsOver, SideToMove, Winner, Move, Side (+5 more)
 
 ### Community 3 - "com.unity.render-pipelines.core"
 Cohesion: 0.05
@@ -147,19 +138,19 @@ Nodes (43): dependencies, depth, source, version, dependencies, depth, source, u
 
 ### Community 4 - "com.unity.2d.tilemap@1.0.0"
 Cohesion: 0.12
-Nodes (17): dependencies, depth, dependencies, depth, source, url, version, source (+9 more)
+Nodes (17): dependencies, depth, source, version, dependencies, depth, source, version (+9 more)
 
 ### Community 5 - "Lock: dt.app-ui"
-Cohesion: 0.11
-Nodes (18): dependencies, depth, source, url, version, dependencies, depth, source (+10 more)
+Cohesion: 0.07
+Nodes (31): dependencies, depth, source, url, version, dependencies, depth, source (+23 more)
 
 ### Community 6 - "Lock: settings-manager"
 Cohesion: 0.11
 Nodes (19): dependencies, depth, source, version, dependencies, depth, source, url (+11 more)
 
 ### Community 7 - "com.unity.modules.jsonserialize@1.0.0"
-Cohesion: 0.12
-Nodes (17): dependencies, depth, source, version, dependencies, depth, source, version (+9 more)
+Cohesion: 0.05
+Nodes (39): dependencies, depth, source, url, version, dependencies, depth, source (+31 more)
 
 ### Community 8 - "com.unity.collab-proxy"
 Cohesion: 0.33
@@ -177,133 +168,101 @@ Nodes (14): com.unity.collab-proxy@2.13.6, com.unity.modules.androidjni@1.0.0, c
 Cohesion: 0.13
 Nodes (15): dependencies, com.unity.2d.aseprite@6.0.0, com.unity.2d.psdimporter@15.0.1, com.unity.modules.ai@1.0.0, com.unity.modules.director@1.0.0, com.unity.modules.screencapture@1.0.0, com.unity.modules.tetgen@1.0.0, com.unity.modules.wind@1.0.0 (+7 more)
 
-### Community 12 - "com.unity.modules.accessibility"
-Cohesion: 0.40
-Nodes (5): dependencies, depth, source, version, com.unity.modules.accessibility
+### Community 12 - "PieceDefinitionAsset"
+Cohesion: 0.13
+Nodes (9): ArmoredAbility, Description, Name, AbilityAsset, ArmoredAbilityAsset, GhostAbilityAsset, PieceDefinitionAsset, Welcome2DScript (+1 more)
 
-### Community 13 - "dependencies"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.2d.animation
+### Community 13 - "com.unity.2d.sprite@1.0.0"
+Cohesion: 0.12
+Nodes (18): dependencies, depth, source, url, version, dependencies, dependencies, depth (+10 more)
 
 ### Community 14 - "com.unity.nuget.newtonsoft-json@3.2.1"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, url, version, com.unity.nuget.newtonsoft-json@3.2.1, com.unity.nuget.newtonsoft-json
+Cohesion: 0.15
+Nodes (13): dependencies, depth, source, url, version, dependencies, depth, source (+5 more)
 
-### Community 15 - "com.unity.modules.imageconversion@1.0.0"
-Cohesion: 0.09
-Nodes (26): dependencies, dependencies, depth, source, url, version, dependencies, depth (+18 more)
+### Community 15 - "Chess.Core.Tests"
+Cohesion: 0.16
+Nodes (5): Evaluator, KingValue, GreedyAI, Chess.Core.Tests, Chess.AI
 
 ### Community 16 - "RunState"
-Cohesion: 0.09
-Nodes (16): Army, Placements, BattleSetup, RunState, CombatIndex, PlayerArmy, RewardOptions, Status (+8 more)
+Cohesion: 0.07
+Nodes (17): Army, Placements, BattleSetup, RunState, CombatIndex, PlayerArmy, RewardOptions, Status (+9 more)
 
 ### Community 17 - "com.unity.2d.common@15.0.0"
-Cohesion: 0.33
-Nodes (6): depth, source, url, version, com.unity.2d.common@15.0.0, com.unity.2d.common
+Cohesion: 0.11
+Nodes (18): depth, source, url, version, dependencies, depth, source, url (+10 more)
 
-### Community 18 - "packages-lock.json"
-Cohesion: 0.12
-Nodes (17): dependencies, depth, source, url, version, depth, dependencies, depth (+9 more)
-
-### Community 19 - "com.unity.modules.ai"
-Cohesion: 0.40
-Nodes (5): dependencies, depth, source, version, com.unity.modules.ai
-
-### Community 20 - "Lock: ext.nunit"
-Cohesion: 0.15
-Nodes (13): dependencies, depth, source, version, dependencies, depth, source, url (+5 more)
-
-### Community 21 - "PieceDefinition"
+### Community 18 - "com.unity.burst@1.8.4"
 Cohesion: 0.05
-Nodes (22): Ability, Description, Name, PieceDefinition, Abilities, Jumps, Name, Slides (+14 more)
+Nodes (44): dependencies, depth, source, version, dependencies, dependencies, depth, source (+36 more)
+
+### Community 19 - "GameController.cs"
+Cohesion: 0.22
+Nodes (3): Chess.UI, Chess.Data, Chess.Presentation
+
+### Community 21 - "Coord"
+Cohesion: 0.14
+Nodes (11): Ability, Description, Name, PieceDefinition, Abilities, Jumps, Name, Slides (+3 more)
 
 ### Community 22 - "com.unity.modules.terrain"
 Cohesion: 0.18
 Nodes (11): dependencies, depth, source, version, dependencies, depth, source, version (+3 more)
 
 ### Community 23 - "com.unity.modules.physics2d@1.0.0"
-Cohesion: 0.15
-Nodes (13): dependencies, depth, source, version, dependencies, depth, source, version (+5 more)
+Cohesion: 0.11
+Nodes (19): dependencies, depth, source, url, version, dependencies, depth, source (+11 more)
 
-### Community 24 - "com.unity.2d.sprite@1.0.0"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, version, com.unity.2d.sprite@1.0.0, com.unity.2d.sprite
-
-### Community 25 - "com.unity.2d.tooling"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.2d.tooling
-
-### Community 26 - "Lock: modules.subsystems"
-Cohesion: 0.18
-Nodes (11): dependencies, depth, source, version, dependencies, depth, source, version (+3 more)
+### Community 26 - "PieceType"
+Cohesion: 0.22
+Nodes (8): PieceType, Bishop, Custom, King, Knight, Pawn, Queen, Rook
 
 ### Community 27 - "packages-lock.json"
-Cohesion: 0.08
-Nodes (29): dependencies, depth, source, version, dependencies, depth, source, version (+21 more)
-
-### Community 28 - "com.unity.modules.imgui@1.0.0"
-Cohesion: 0.18
-Nodes (11): dependencies, depth, source, version, dependencies, depth, source, version (+3 more)
-
-### Community 29 - "com.unity.2d.spriteshape"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.2d.spriteshape
+Cohesion: 0.09
+Nodes (23): dependencies, depth, source, version, dependencies, depth, source, version (+15 more)
 
 ### Community 30 - "com.unity.modules.unitywebrequest@1.0.0"
 Cohesion: 0.06
-Nodes (39): dependencies, depth, source, version, dependencies, depth, source, version (+31 more)
+Nodes (34): dependencies, depth, source, version, dependencies, depth, source, version (+26 more)
 
-### Community 31 - "com.unity.2d.psdimporter"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.2d.psdimporter
+### Community 31 - "GhostAbility"
+Cohesion: 0.50
+Nodes (3): GhostAbility, Description, Name
 
-### Community 32 - "dependencies"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.2d.aseprite
-
-### Community 33 - "com.unity.nuget.mono-cecil@1.11.5"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, url, version, com.unity.nuget.mono-cecil@1.11.5, com.unity.nuget.mono-cecil
-
-### Community 34 - "dependencies"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.ai.assistant
-
-### Community 35 - "com.unity.mathematics@1.2.6"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, version, com.unity.mathematics@1.2.6, com.unity.mathematics
+### Community 32 - "com.unity.mathematics@1.2.6"
+Cohesion: 0.17
+Nodes (12): dependencies, depth, source, url, version, dependencies, depth, source (+4 more)
 
 ### Community 36 - "com.unity.inputsystem"
-Cohesion: 0.11
-Nodes (18): dependencies, depth, source, url, version, dependencies, depth, source (+10 more)
+Cohesion: 0.12
+Nodes (16): dependencies, depth, source, url, version, depth, source, version (+8 more)
 
-### Community 38 - "com.unity.modules.ui@1.0.0"
-Cohesion: 0.17
-Nodes (12): dependencies, depth, source, version, dependencies, depth, source, version (+4 more)
+### Community 38 - "com.unity.modules.imgui@1.0.0"
+Cohesion: 0.08
+Nodes (25): dependencies, depth, source, version, dependencies, depth, source, version (+17 more)
 
 ### Community 88 - "dependencies"
-Cohesion: 0.14
-Nodes (14): dependencies, depth, source, version, dependencies, depth, source, version (+6 more)
+Cohesion: 0.08
+Nodes (24): dependencies, depth, source, version, dependencies, depth, source, version (+16 more)
 
 ## Knowledge Gaps
-- **44 isolated node(s):** `Name`, `Description`, `Placements`, `InCombat`, `ChoosingReward` (+39 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 333 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **44 isolated node(s):** `Size`, `Board`, `IsOver`, `SideToMove`, `Winner` (+39 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 338 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **49 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `dependencies` connect `dependencies` to `com.unity.render-pipelines.core`, `com.unity.2d.tilemap@1.0.0`, `Lock: dt.app-ui`, `Lock: settings-manager`, `com.unity.modules.jsonserialize@1.0.0`, `com.unity.collab-proxy`, `Lock: modules.cloth`, `com.unity.modules.accessibility`, `dependencies`, `com.unity.nuget.newtonsoft-json@3.2.1`, `com.unity.modules.imageconversion@1.0.0`, `com.unity.2d.common@15.0.0`, `packages-lock.json`, `com.unity.modules.ai`, `Lock: ext.nunit`, `com.unity.modules.terrain`, `com.unity.modules.physics2d@1.0.0`, `com.unity.2d.sprite@1.0.0`, `com.unity.2d.tooling`, `Lock: modules.subsystems`, `packages-lock.json`, `com.unity.modules.imgui@1.0.0`, `com.unity.2d.spriteshape`, `com.unity.modules.unitywebrequest@1.0.0`, `com.unity.2d.psdimporter`, `dependencies`, `com.unity.nuget.mono-cecil@1.11.5`, `dependencies`, `com.unity.mathematics@1.2.6`, `com.unity.inputsystem`, `com.unity.modules.ui@1.0.0`?**
-  _High betweenness centrality (0.205) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `dependencies` to `com.unity.render-pipelines.core`, `com.unity.2d.tilemap@1.0.0`, `Lock: dt.app-ui`, `Lock: settings-manager`, `com.unity.modules.jsonserialize@1.0.0`, `com.unity.collab-proxy`, `Lock: modules.cloth`, `com.unity.2d.sprite@1.0.0`, `com.unity.nuget.newtonsoft-json@3.2.1`, `com.unity.2d.common@15.0.0`, `com.unity.burst@1.8.4`, `com.unity.modules.terrain`, `com.unity.modules.physics2d@1.0.0`, `packages-lock.json`, `com.unity.modules.unitywebrequest@1.0.0`, `com.unity.mathematics@1.2.6`, `com.unity.inputsystem`, `com.unity.modules.imgui@1.0.0`?**
+  _High betweenness centrality (0.192) - this node is a cross-community bridge._
 - **Are the 40 inferred relationships involving `Board` (e.g. with `BoardMoveTests.BlackPawn_OnFirstRank_BecomeQueen()` and `BoardMoveTests.MakeMove_FromEmptySquare_Throws()`) actually correct?**
   _`Board` has 40 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Name`, `Description`, `Placements` to the rest of the system?**
+- **What connects `Size`, `Board`, `IsOver` to the rest of the system?**
   _44 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Board & Greedy AI` be split into smaller, more focused modules?**
-  _Cohesion score 0.07723577235772358 - nodes in this community are weakly interconnected._
-- **Why does `Piece` connect `Board & Greedy AI` to `Core Script Modules`, `RunState`, `PieceDefinition`?**
+  _Cohesion score 0.09540702016430172 - nodes in this community are weakly interconnected._
+- **Why does `Piece` connect `Board & Greedy AI` to `Minimax AI & Coordinates`, `Chess.Core`, `RunState`, `Coord`, `PieceType`, `BoardView.GetSprite`?**
   _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **Are the 38 inferred relationships involving `Piece` (e.g. with `Board.CreateStandard()` and `Board.MakeMove()`) actually correct?**
   _`Piece` has 38 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Minimax AI & Coordinates` be split into smaller, more focused modules?**
-  _Cohesion score 0.09915966386554621 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09716599190283401 - nodes in this community are weakly interconnected._

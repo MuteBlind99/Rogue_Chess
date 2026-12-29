@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Chess.Core;
 using Chess.Data;
 using Chess.Run;
+using Chess.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -9,45 +10,89 @@ namespace Chess.Presentation
 {
     /// <summary>
     /// Gère la run : crée les combats, reçoit leur résultat, distribue les récompenses.
-    /// Les règles de la run sont dans RunState (Core) ; ce script ne fait que les relier à Unity.
+    /// Les règles sont dans RunState ; ce script les relie à Unity.
     /// </summary>
     public class RunController : MonoBehaviour
     {
-        [SerializeField] private GameController gameController;
-        [SerializeField] private PieceDefinitionAsset[] rewardPool = new PieceDefinitionAsset[0];
+        private const int NoPendingOption = -1;
 
-        [Tooltip("0 = une graine au hasard. Une autre valeur rejoue toujours la même run.")]
-        [SerializeField] private int seed;
+        [SerializeField] private GameController gameController;
+        [SerializeField] private BoardView boardView;
+        [SerializeField] private RewardScreen rewardScreen;
+        [SerializeField] private PieceDefinitionAsset[] rewardPool = new PieceDefinitionAsset[0];
+        [SerializeField] private RunEndScreen runEndScreen;
+
+        private readonly List<PieceDefinition> _pool = new List<PieceDefinition>();
+
+        [Tooltip("0 = une graine au hasard. Une autre valeur rejoue toujours la même run.")] [SerializeField]
+        private int seed;
+
 
         private RunState _run;
 
+        // L'option choisie, en attente de sa case.
+        private int _pendingOption = NoPendingOption;
+
         private void Start()
         {
-            // Les assets de l'inspecteur deviennent des définitions pour le Core.
-            var pool = new List<PieceDefinition>();
             foreach (PieceDefinitionAsset asset in rewardPool)
             {
                 if (asset != null)
-                    pool.Add(asset.ToDefinition());
+                    _pool.Add(asset.ToDefinition());
             }
 
-            // UnityEngine.Random en entier : System.Random existe aussi, il faut préciser lequel.
-            int runSeed = seed != 0 ? seed : UnityEngine.Random.Range(1, int.MaxValue);
-            Debug.Log($"Nouvelle run (graine {runSeed})");
-
-            _run = new RunState(Army.CreateStandard(), pool, runSeed);
-
-            // On s'abonne à la fin des combats.
             gameController.BattleEnded += OnBattleEnded;
+            rewardScreen.OptionChosen += OnOptionChosen;
+            runEndScreen.NewRunRequested += OnNewRunRequested;
 
-            StartCombat();
+            StartRun();
         }
 
         private void OnDestroy()
         {
-            // On se désabonne, pour ne jamais être appelé après avoir été détruit.
             if (gameController != null)
                 gameController.BattleEnded -= OnBattleEnded;
+
+            if (rewardScreen != null)
+                rewardScreen.OptionChosen -= OnOptionChosen;
+
+            if (runEndScreen != null)
+                runEndScreen.NewRunRequested -= OnNewRunRequested;
+        }
+
+        private void OnNewRunRequested()
+        {
+            runEndScreen.Hide();
+            StartRun();
+        }
+
+// À chaque nouvelle run.
+        private void StartRun()
+        {
+            int runSeed = seed != 0 ? seed : UnityEngine.Random.Range(1, int.MaxValue);
+            Debug.Log($"Nouvelle run (graine {runSeed})");
+
+            _pendingOption = NoPendingOption;
+            _run = new RunState(Army.CreateStandard(), _pool, runSeed);
+            StartCombat();
+        }
+
+        private void Update()
+        {
+#if UNITY_EDITOR
+            // Triche, seulement dans l'éditeur : W = gagner le combat en cours.
+            if (_run.Status == RunStatus.InCombat
+                && Keyboard.current != null
+                && Keyboard.current.wKey.wasPressedThisFrame)
+            {
+                OnBattleEnded(true);
+                return;
+            }
+#endif
+
+            bool isPlacing = _pendingOption != NoPendingOption;
+            if (isPlacing && Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)
+                TryPlaceReward();
         }
 
         private void StartCombat()
@@ -61,26 +106,25 @@ namespace Chess.Presentation
         // Appelée par l'événement BattleEnded du GameController.
         private void OnBattleEnded(bool playerWon)
         {
+            gameController.StopBattle();
             _run.ReportCombatResult(playerWon);
 
             switch (_run.Status)
             {
                 case RunStatus.ChoosingReward:
-                    ChooseRewardAutomatically();
+                    ShowRewards();
                     break;
 
                 case RunStatus.Won:
-                    Debug.Log("Run gagnée !");
-                    break;
-
                 case RunStatus.Lost:
-                    Debug.Log($"Run perdue au combat {_run.CombatIndex + 1}.");
+                    bool won = _run.Status == RunStatus.Won;
+                    runEndScreen.Show(won, _run.CombatIndex + 1, _run.TotalCombats);
                     break;
             }
         }
 
-        // TEMPORAIRE (étape 3a) : sera remplacé par l'écran de récompense à l'étape 3b.
-        private void ChooseRewardAutomatically()
+        // Étape 1 : le joueur voit les options.
+        private void ShowRewards()
         {
             if (_run.RewardOptions.Count == 0)
             {
@@ -88,28 +132,48 @@ namespace Chess.Presentation
                 return;
             }
 
-            for (int i = 0; i < _run.RewardOptions.Count; i++)
-                Debug.Log($"Option {i} : {_run.RewardOptions[i].Name}");
+            rewardScreen.Show(_run.RewardOptions);
+        }
 
-            Debug.Log($"Choix automatique : {_run.RewardOptions[0].Name} en b1");
-            _run.ChooseReward(0, Coord.Parse("b1"));
+        // Étape 2 : il en a choisi une, on lui montre son armée.
+        private void OnOptionChosen(int option)
+        {
+            _pendingOption = option;
+            rewardScreen.ShowPlacementHint();
 
+            // Une armée ennemie vide : seules les pièces du joueur s'affichent.
+            boardView.Refresh(BattleSetup.CreateBoard(_run.PlayerArmy, new Army()));
+
+            var squares = new List<Coord>();
+            foreach (var (square, definition) in _run.PlayerArmy.Placements)
+            {
+                if (IsReplaceable(definition))
+                    squares.Add(square);
+            }
+
+            boardView.ShowSquareHighlights(squares);
+        }
+
+        // Étape 3 : il clique sur la pièce à remplacer.
+        private void TryPlaceReward()
+        {
+            Coord square = boardView.ScreenToCoord();
+
+            // Case vide, hors du plateau, ou roi : on attend un autre clic.
+            if (!IsReplaceable(_run.PlayerArmy.At(square)))
+                return;
+
+            _run.ChooseReward(_pendingOption, square);
+            _pendingOption = NoPendingOption;
+
+            rewardScreen.Hide();
+            boardView.ClearHighlights();
             StartCombat();
         }
 
-#if UNITY_EDITOR
-        // Triche, seulement dans l'éditeur : W = gagner le combat en cours.
-        private void Update()
+        private static bool IsReplaceable(PieceDefinition definition)
         {
-            if (Keyboard.current != null
-                && Keyboard.current.wKey.wasPressedThisFrame
-                && _run != null
-                && _run.Status == RunStatus.InCombat)
-            {
-                Debug.Log("[Triche] Victoire forcée");
-                OnBattleEnded(true);
-            }
+            return definition != null && definition.Type != PieceType.King;
         }
-#endif
     }
 }
